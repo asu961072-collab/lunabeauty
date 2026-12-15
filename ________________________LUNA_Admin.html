@@ -1,0 +1,443 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>افزودن / ویرایش محصول — LUNA Admin</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="a37c8abe387a81ec===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-crimson': '#7B162C',
+        'brand-blush': '#F7D9DF',
+        'brand-cream': '#FAF5F2',
+        'success': '#1B6B43',
+        'on-success': '#FFFFFF',
+        'warning': '#8F5300',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#5A0019',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#7B162C',
+        'light-on-primary-container': '#FFDADB',
+        'light-secondary': '#7F525A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FEC2CC',
+        'light-on-secondary-container': '#321018',
+        'light-tertiary': '#451D13',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#603227',
+        'light-on-tertiary-container': '#FFDAD2',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F6',
+        'light-on-background': '#211A18',
+        'light-surface': '#FFF8F6',
+        'light-surface-dim': '#E6D7D3',
+        'light-surface-bright': '#FFF8F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF1ED',
+        'light-surface-container': '#FAEBE7',
+        'light-surface-container-high': '#F4E5E1',
+        'light-surface-container-highest': '#EEDFDC',
+        'light-on-surface': '#211A18',
+        'light-surface-variant': '#FADBDD',
+        'light-on-surface-variant': '#564143',
+        'light-outline': '#8A7172',
+        'light-outline-variant': '#DDC0C1',
+        'light-inverse-surface': '#372E2C',
+        'light-inverse-on-surface': '#FDEDEA',
+        'light-inverse-primary': '#FFB2B9',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#FFB2B9',
+        'dark-on-primary': '#66031E',
+        'dark-primary-container': '#7B162C',
+        'dark-on-primary-container': '#FFDADB',
+        'dark-secondary': '#F2B7C1',
+        'dark-on-secondary': '#4B252D',
+        'dark-secondary-container': '#673D45',
+        'dark-on-secondary-container': '#FFD9DE',
+        'dark-tertiary': '#FAB6A6',
+        'dark-on-tertiary': '#4E241A',
+        'dark-tertiary-container': '#603227',
+        'dark-on-tertiary-container': '#FFDAD2',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#191210',
+        'dark-on-background': '#EEDFDC',
+        'dark-surface': '#191210',
+        'dark-surface-dim': '#191210',
+        'dark-surface-bright': '#403735',
+        'dark-surface-container-lowest': '#130D0B',
+        'dark-surface-container-low': '#211A18',
+        'dark-surface-container': '#261E1C',
+        'dark-surface-container-high': '#302826',
+        'dark-surface-container-highest': '#3C3330',
+        'dark-on-surface': '#EEDFDC',
+        'dark-surface-variant': '#564143',
+        'dark-on-surface-variant': '#DDC0C1',
+        'dark-outline': '#A58A8C',
+        'dark-outline-variant': '#564143',
+        'dark-inverse-surface': '#EEDFDC',
+        'dark-inverse-on-surface': '#372E2C',
+        'dark-inverse-primary': '#A53749',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        '2xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Vazirmatn"', 'sans-serif'],
+        'headline': ['"Vazirmatn"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['36px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md-mobile': ['26px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'card-hover': '280ms',
+        'surface-enter': '320ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'card-hover': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex">
+
+    <!-- Desktop Sidebar -->
+    <aside class="w-64 shrink-0 bg-light-surface-container-lowest border-l border-light-outline-variant/60 min-h-screen hidden lg:flex flex-col justify-between">
+      <div class="p-6 flex flex-col gap-8">
+        <a href="../admin-dashboard/AdminDashboard.html" class="flex items-center gap-3 text-light-primary">
+          <svg width="26" height="26" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+            <circle cx="14" cy="14" r="13" stroke="currentColor" stroke-width="1.5"></circle>
+            <path d="M16.5 7.5C12.91 7.5 10 10.41 10 14C10 17.59 12.91 20.5 16.5 20.5C14.1 20.5 12.2 17.59 12.2 14C12.2 10.41 14.1 7.5 16.5 7.5Z" fill="currentColor"></path>
+          </svg>
+          <div class="flex flex-col">
+            <span class="font-headline text-headline-sm text-light-primary leading-tight">LUNA</span>
+            <span class="font-label text-label-md text-light-on-surface-variant">پنل مدیریت</span>
+          </div>
+        </a>
+        <nav aria-label="منوی مدیریت" class="flex flex-col gap-1.5">
+          <a href="../admin-dashboard/AdminDashboard.html" class="flex items-center gap-3 px-4 py-2.5 rounded-xl text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dashboard</span><span>داشبورد</span>
+          </a>
+          <a href="../admin-products/AdminProducts.html" class="flex items-center gap-3 px-4 py-2.5 rounded-xl bg-light-primary text-light-on-primary font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">inventory_2</span><span>محصولات</span>
+          </a>
+          <a href="../admin-categories/AdminCategories.html" class="flex items-center gap-3 px-4 py-2.5 rounded-xl text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">category</span><span>دسته‌بندی‌ها</span>
+          </a>
+          <a href="../admin-orders/AdminOrders.html" class="flex items-center gap-3 px-4 py-2.5 rounded-xl text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">receipt_long</span><span>سفارش‌ها</span>
+          </a>
+          <a href="../admin-customers/AdminCustomers.html" class="flex items-center gap-3 px-4 py-2.5 rounded-xl text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">group</span><span>مشتریان</span>
+          </a>
+          <a href="../admin-discounts/AdminDiscounts.html" class="flex items-center gap-3 px-4 py-2.5 rounded-xl text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">sell</span><span>کدهای تخفیف</span>
+          </a>
+          <a href="../admin-content/AdminContent.html" class="flex items-center gap-3 px-4 py-2.5 rounded-xl text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">edit_document</span><span>محتوای سایت</span>
+          </a>
+          <a href="../admin-settings/AdminSettings.html" class="flex items-center gap-3 px-4 py-2.5 rounded-xl text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">settings</span><span>تنظیمات</span>
+          </a>
+          <a href="../admin-settings/AdminSettings.html?tab=seo" class="flex items-center gap-3 px-4 py-2.5 rounded-xl text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">travel_explore</span><span>SEO</span>
+          </a>
+        </nav>
+      </div>
+      <div class="p-6 border-t border-light-outline-variant/50 flex flex-col gap-1.5">
+        <a href="../home/Home.html" class="flex items-center gap-3 px-4 py-2.5 rounded-xl text-light-primary hover:bg-light-surface-container font-label text-label-lg">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">storefront</span><span>مشاهده فروشگاه</span>
+        </a>
+        <a href="../auth/Auth.html" class="flex items-center gap-3 px-4 py-2.5 rounded-xl text-light-error hover:bg-light-error-container/40 font-label text-label-lg">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">logout</span><span>خروج</span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <header class="sticky top-0 z-30 h-16 bg-light-surface border-b border-light-outline-variant/60 px-6 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-3">
+          <a href="../admin-products/AdminProducts.html" aria-label="بازگشت به محصولات" class="w-9 h-9 rounded-full flex items-center justify-center hover:bg-light-surface-container text-light-on-surface">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">arrow_forward</span>
+          </a>
+          <h1 class="font-headline text-headline-md text-light-on-surface">افزودن / ویرایش محصول</h1>
+        </div>
+        <div class="flex items-center gap-2.5">
+          <a href="../admin-products/AdminProducts.html" class="rounded-full border border-light-outline-variant bg-light-surface-container-lowest px-4 py-2 font-label text-label-lg text-light-on-surface hover:border-light-primary">لغو</a>
+          <button type="button" onclick="saveProduct(true)" class="hidden sm:inline-flex rounded-full border border-light-primary text-light-primary px-4 py-2 font-label text-label-lg hover:bg-light-surface-container">ذخیره و مشاهده</button>
+          <button type="button" onclick="saveProduct(false)" class="rounded-full bg-light-primary text-light-on-primary px-5 py-2 font-label text-label-lg hover:bg-light-primary-container">ذخیره</button>
+        </div>
+      </header>
+
+      <main class="flex-1 p-6 lg:p-8 max-w-[1280px] w-full mx-auto">
+        <form id="product-form" class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+
+          <!-- Right Column (Main Info + Images + SEO) -->
+          <div class="lg:col-span-8 flex flex-col gap-6">
+            <!-- General Info -->
+            <section class="rounded-2xl bg-light-surface-container-lowest border border-light-outline-variant/60 p-6 flex flex-col gap-5">
+              <h2 class="font-headline text-headline-sm text-light-on-surface">اطلاعات پایه محصول</h2>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <label class="flex flex-col gap-2">
+                  <span class="font-label text-label-lg text-light-on-surface">نام محصول</span>
+                  <input type="text" value="سرم اکسیس وای (AXIS-Y)" class="w-full rounded DEFAULT bg-light-surface-container-lowest border border-light-outline-variant px-4 py-2.5 text-body-md focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+                </label>
+                <label class="flex flex-col gap-2">
+                  <span class="font-label text-label-lg text-light-on-surface">مدل / برند</span>
+                  <input type="text" value="AXIS-Y Dark Spot Correcting" class="w-full rounded DEFAULT bg-light-surface-container-lowest border border-light-outline-variant px-4 py-2.5 text-body-md focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+                </label>
+              </div>
+              <label class="flex flex-col gap-2">
+                <span class="font-label text-label-lg text-light-on-surface">دسته</span>
+                <select class="w-full rounded DEFAULT bg-light-surface-container-lowest border border-light-outline-variant px-4 py-2.5 text-body-md focus:border-light-primary focus:outline-none">
+                  <option selected>محصولات مراقبت پوست</option>
+                  <option>محصولات مراقبت مو</option>
+                  <option>محصولات آرایشی</option>
+                  <option>محصولات ورزشی و تجهیزات SNPE</option>
+                </select>
+              </label>
+              <label class="flex flex-col gap-2">
+                <span class="font-label text-label-lg text-light-on-surface">توضیح کوتاه</span>
+                <input type="text" value="سرم مراقبتی با تمرکز بر کمک به کاهش جوش، بهبود ظاهر لک‌ها و شفاف‌تر شدن پوست." class="w-full rounded DEFAULT bg-light-surface-container-lowest border border-light-outline-variant px-4 py-2.5 text-body-md focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">
+              </label>
+              <label class="flex flex-col gap-2">
+                <span class="font-label text-label-lg text-light-on-surface">توضیح کامل</span>
+                <textarea rows="4" class="w-full rounded DEFAULT bg-light-surface-container-lowest border border-light-outline-variant px-4 py-2.5 text-body-md focus:border-light-primary focus:ring-2 focus:ring-light-primary/20 focus:outline-none">توضیحات تکمیلی محصول پس از تأیید نهایی مشخصات فنی توسط فروشگاه لونا منتشر می‌شود.</textarea>
+              </label>
+            </section>
+
+            <!-- Pricing & Inventory -->
+            <section class="rounded-2xl bg-light-surface-container-lowest border border-light-outline-variant/60 p-6 flex flex-col gap-5">
+              <h2 class="font-headline text-headline-sm text-light-on-surface">قیمت‌گذاری و موجودی</h2>
+              <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <label class="flex flex-col gap-2">
+                  <span class="font-label text-label-lg text-light-on-surface">قیمت (تومان)</span>
+                  <input id="p-price" type="number" value="2980000" class="w-full rounded DEFAULT bg-light-surface-container-lowest border border-light-outline-variant px-4 py-2.5 text-body-md tabular-nums focus:border-light-primary focus:outline-none">
+                </label>
+                <label class="flex flex-col gap-2">
+                  <span class="font-label text-label-lg text-light-on-surface">قیمت تخفیف (تومان)</span>
+                  <input id="p-discount-price" type="number" placeholder="اختیاری" class="w-full rounded DEFAULT bg-light-surface-container-lowest border border-light-outline-variant px-4 py-2.5 text-body-md tabular-nums focus:border-light-primary focus:outline-none">
+                </label>
+                <label class="flex flex-col gap-2">
+                  <span class="font-label text-label-lg text-light-on-surface">درصد تخفیف</span>
+                  <input id="p-discount-pct" type="number" placeholder="۰٪" class="w-full rounded DEFAULT bg-light-surface-container-lowest border border-light-outline-variant px-4 py-2.5 text-body-md tabular-nums focus:border-light-primary focus:outline-none">
+                </label>
+              </div>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <label class="flex flex-col gap-2">
+                  <span class="font-label text-label-lg text-light-on-surface">موجودی</span>
+                  <input type="number" value="12" class="w-full rounded DEFAULT bg-light-surface-container-lowest border border-light-outline-variant px-4 py-2.5 text-body-md tabular-nums focus:border-light-primary focus:outline-none">
+                </label>
+                <label class="flex flex-col gap-2">
+                  <span class="font-label text-label-lg text-light-on-surface">SKU / کد محصول</span>
+                  <input type="text" value="LUNA-AX-01" dir="ltr" class="w-full rounded DEFAULT bg-light-surface-container-lowest border border-light-outline-variant px-4 py-2.5 font-mono text-mono-sm text-left focus:border-light-primary focus:outline-none">
+                </label>
+              </div>
+            </section>
+
+            <!-- Images Management -->
+            <section class="rounded-2xl bg-light-surface-container-lowest border border-light-outline-variant/60 p-6 flex flex-col gap-5">
+              <div class="flex items-center justify-between">
+                <h2 class="font-headline text-headline-sm text-light-on-surface">تصاویر محصول</h2>
+                <button type="button" onclick="alert(&#39;در نسخه نهایی امکان آپلود مستقیم فایل فعال می‌شود.&#39;)" class="inline-flex items-center gap-1.5 rounded-full bg-light-surface-container text-light-primary px-4 py-2 font-label text-label-lg hover:bg-light-secondary-container">
+                  <span class="material-symbols-outlined text-[18px]" aria-hidden="true">upload</span>
+                  <span>Upload تصویر</span>
+                </button>
+              </div>
+
+              <div class="grid grid-cols-1 sm:grid-cols-12 gap-5 items-start">
+                <!-- Main Image Preview -->
+                <div class="sm:col-span-5 flex flex-col gap-2">
+                  <span class="font-label text-label-md text-light-on-surface-variant">تصویر اصلی (Main Image)</span>
+                  <div class="relative aspect-square rounded-xl overflow-hidden border border-light-outline-variant bg-light-surface-container-low">
+                    <img id="main-preview" src="https://lh3.googleusercontent.com/aida/ALJJyrBywjIl0vIeRKxCUqwZeJLZJ2XUT6BMaP6hnSPXilIHgaH7LlUdt8LMj4ncOjJpaWpAdsmcJyfIGrPU0OiIvp8sGUNO-ATQ3KzYX0uMYueHswYpek74VoWQvhuR1OTLwabzWi-1aUgYb9i170NOug5_l92Z5O4qZo6TzNcrS13nqA86b-9h1P5QJNsyCgS9mWKnWHc7ymXUFiUFlcAvUbFukZ0l1BP6J7W1X4dBtB_0QjEKGEgQGN_R" alt="پیش‌نمایش محصول" class="w-full h-full object-cover" data-stitch-original-src="f958157fdddc6849===../../images/prod_axisy_serum.jpg">
+                    <span class="absolute top-3 right-3 rounded-full bg-light-primary text-light-on-primary px-3 py-1 font-label text-label-md">تصویر اصلی</span>
+                  </div>
+                </div>
+
+                <!-- Gallery -->
+                <div class="sm:col-span-7 flex flex-col gap-3">
+                  <span class="font-label text-label-md text-light-on-surface-variant">گالری تصاویر (Reorder / Delete / Preview)</span>
+                  <div class="grid grid-cols-3 gap-3">
+                    <div class="group relative aspect-square rounded-xl overflow-hidden border border-light-outline-variant bg-light-surface-container-low">
+                      <img src="https://lh3.googleusercontent.com/aida/ALJJyrBywjIl0vIeRKxCUqwZeJLZJ2XUT6BMaP6hnSPXilIHgaH7LlUdt8LMj4ncOjJpaWpAdsmcJyfIGrPU0OiIvp8sGUNO-ATQ3KzYX0uMYueHswYpek74VoWQvhuR1OTLwabzWi-1aUgYb9i170NOug5_l92Z5O4qZo6TzNcrS13nqA86b-9h1P5QJNsyCgS9mWKnWHc7ymXUFiUFlcAvUbFukZ0l1BP6J7W1X4dBtB_0QjEKGEgQGN_R" alt="گالری ۱" class="w-full h-full object-cover" data-stitch-original-src="f958157fdddc6849===../../images/prod_axisy_serum.jpg">
+                      <div class="absolute inset-x-1 bottom-1 flex items-center justify-between gap-1 bg-light-surface-container-lowest/90 rounded-lg px-1.5 py-1">
+                        <button type="button" onclick="setPreview(&#39;../../images/prod_axisy_serum.jpg&#39;)" aria-label="پیش‌نمایش" class="text-light-primary"><span class="material-symbols-outlined text-[16px]">visibility</span></button>
+                        <button type="button" aria-label="جابه‌جایی" class="text-light-on-surface-variant"><span class="material-symbols-outlined text-[16px]">drag_indicator</span></button>
+                        <button type="button" aria-label="حذف" class="text-light-error"><span class="material-symbols-outlined text-[16px]">delete</span></button>
+                      </div>
+                    </div>
+                    <div class="group relative aspect-square rounded-xl overflow-hidden border border-light-outline-variant bg-light-surface-container-low">
+                      <img src="https://lh3.googleusercontent.com/aida/ALJJyrC6XE34k6eQIsF1pGIOaPMjqMSPvCtDxRxnp-Zip4JR98iUXa9TLwUXXODbtVuB5rVrQRbYXKxAxKGW_vmxYz-olyxKeY-hzDoXMkyxP3nTixOaVsHV38nUMN3N4dMcRT_AFuo2BsIsuHSdXddGRvykAuTnRaTfsI3H441JIaoZmNSPp9EVfafdIALr-w4kloiWia6O6O6cueH3h2l2anfMdSDtzmekMOffFPn6qZabhHAwEx3xzjFNdjU" alt="گالری ۲" class="w-full h-full object-cover" data-stitch-original-src="17dcf185717a9ef4===../../images/campaign_skincare.jpg">
+                      <div class="absolute inset-x-1 bottom-1 flex items-center justify-between gap-1 bg-light-surface-container-lowest/90 rounded-lg px-1.5 py-1">
+                        <button type="button" onclick="setPreview(&#39;../../images/campaign_skincare.jpg&#39;)" aria-label="پیش‌نمایش" class="text-light-primary"><span class="material-symbols-outlined text-[16px]">visibility</span></button>
+                        <button type="button" aria-label="جابه‌جایی" class="text-light-on-surface-variant"><span class="material-symbols-outlined text-[16px]">drag_indicator</span></button>
+                        <button type="button" aria-label="حذف" class="text-light-error"><span class="material-symbols-outlined text-[16px]">delete</span></button>
+                      </div>
+                    </div>
+                    <button type="button" class="aspect-square rounded-xl border-2 border-dashed border-light-outline-variant flex flex-col items-center justify-center gap-1 text-light-on-surface-variant hover:border-light-primary hover:text-light-primary">
+                      <span class="material-symbols-outlined text-[24px]" aria-hidden="true">add_photo_alternate</span>
+                      <span class="font-label text-label-md">افزودن</span>
+                    </button>
+                  </div>
+                </div>
+              </div>
+            </section>
+
+            <!-- SEO Section -->
+            <section class="rounded-2xl bg-light-surface-container-lowest border border-light-outline-variant/60 p-6 flex flex-col gap-4">
+              <h2 class="font-headline text-headline-sm text-light-on-surface">تنظیمات سئو محصول (SEO)</h2>
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <label class="flex flex-col gap-2">
+                  <span class="font-label text-label-lg text-light-on-surface">SEO Title</span>
+                  <input type="text" value="خرید سرم اکسیس وای (AXIS-Y) اصل | فروشگاه لونا" class="w-full rounded DEFAULT bg-light-surface-container-lowest border border-light-outline-variant px-4 py-2.5 text-body-md focus:border-light-primary focus:outline-none">
+                </label>
+                <label class="flex flex-col gap-2">
+                  <span class="font-label text-label-lg text-light-on-surface">Slug</span>
+                  <input type="text" value="axis-y-serum" dir="ltr" class="w-full rounded DEFAULT bg-light-surface-container-lowest border border-light-outline-variant px-4 py-2.5 font-mono text-mono-sm text-left focus:border-light-primary focus:outline-none">
+                </label>
+              </div>
+              <label class="flex flex-col gap-2">
+                <span class="font-label text-label-lg text-light-on-surface">Meta Description</span>
+                <textarea rows="2" class="w-full rounded DEFAULT bg-light-surface-container-lowest border border-light-outline-variant px-4 py-2.5 text-body-md focus:border-light-primary focus:outline-none">سرم مراقبتی اکسیس وای با تمرکز بر کاهش جوش و شفاف‌تر شدن پوست در فروشگاه تخصصی لونا.</textarea>
+              </label>
+              <label class="flex flex-col gap-2">
+                <span class="font-label text-label-lg text-light-on-surface">Alt Text تصویر اصلی</span>
+                <input type="text" value="سرم مراقبت پوست اکسیس وای (AXIS-Y) فروشگاه لونا" class="w-full rounded DEFAULT bg-light-surface-container-lowest border border-light-outline-variant px-4 py-2.5 text-body-md focus:border-light-primary focus:outline-none">
+              </label>
+            </section>
+          </div>
+
+          <!-- Left Column (Status, Flags, Telegram Link) -->
+          <div class="lg:col-span-4 flex flex-col gap-6">
+            <section class="rounded-2xl bg-light-surface-container-lowest border border-light-outline-variant/60 p-6 flex flex-col gap-4">
+              <h2 class="font-headline text-headline-sm text-light-on-surface">وضعیت انتشار</h2>
+              <label class="flex flex-col gap-2">
+                <span class="font-label text-label-lg text-light-on-surface">وضعیت محصول</span>
+                <select class="w-full rounded DEFAULT bg-light-surface-container-lowest border border-light-outline-variant px-4 py-2.5 text-body-md focus:border-light-primary focus:outline-none">
+                  <option selected>منتشر شده (فعال)</option>
+                  <option>پیش‌نویس</option>
+                  <option>نیازمند تأیید موجودی</option>
+                </select>
+              </label>
+
+              <div class="border-t border-light-outline-variant/50 pt-4 flex flex-col gap-3">
+                <label class="flex items-center justify-between cursor-pointer">
+                  <span class="font-body text-body-md text-light-on-surface">محصول ویژه</span>
+                  <input type="checkbox" checked class="rounded text-light-primary focus:ring-light-primary">
+                </label>
+                <label class="flex items-center justify-between cursor-pointer">
+                  <span class="font-body text-body-md text-light-on-surface">پرفروش</span>
+                  <input type="checkbox" checked class="rounded text-light-primary focus:ring-light-primary">
+                </label>
+                <label class="flex items-center justify-between cursor-pointer">
+                  <span class="font-body text-body-md text-light-on-surface">محصول جدید</span>
+                  <input type="checkbox" class="rounded text-light-primary focus:ring-light-primary">
+                </label>
+              </div>
+            </section>
+
+            <section class="rounded-2xl bg-light-surface-container-lowest border border-light-outline-variant/60 p-6 flex flex-col gap-4">
+              <h2 class="font-headline text-headline-sm text-light-on-surface">لینک خرید تلگرام</h2>
+              <label class="flex flex-col gap-2">
+                <span class="font-label text-label-md text-light-on-surface-variant">آدرس مستقیم پشتیبانی/خرید</span>
+                <input type="url" value="https://t.me/Lunaloop01" dir="ltr" class="w-full rounded DEFAULT bg-light-surface-container-lowest border border-light-outline-variant px-4 py-2.5 font-mono text-mono-sm text-left focus:border-light-primary focus:outline-none">
+              </label>
+            </section>
+
+            <div class="flex flex-col gap-3">
+              <button type="button" onclick="saveProduct(false)" class="w-full rounded-full bg-light-primary text-light-on-primary py-3 font-label text-label-lg hover:bg-light-primary-container transition-colors">ذخیره تغییرات</button>
+              <button type="button" onclick="saveProduct(true)" class="w-full rounded-full border border-light-primary text-light-primary py-3 font-label text-label-lg hover:bg-light-surface-container transition-colors">ذخیره و مشاهده در فروشگاه</button>
+              <a href="../admin-products/AdminProducts.html" class="w-full text-center rounded-full border border-light-outline-variant py-3 font-label text-label-lg text-light-on-surface-variant hover:text-light-on-surface">لغو</a>
+            </div>
+          </div>
+
+        </form>
+      </main>
+    </div>
+  </div>
+
+  <div id="admin-toast" hidden role="status" class="fixed bottom-6 left-6 z-50 rounded-full bg-light-inverse-surface text-light-inverse-on-surface px-5 py-3 shadow-lg flex items-center gap-3">
+    <span class="material-symbols-outlined text-[18px] text-light-inverse-primary" aria-hidden="true">check_circle</span>
+    <span class="font-label text-label-lg">اطلاعات محصول به‌صورت نمایشی ذخیره شد</span>
+  </div>
+
+  <script>
+    function setPreview(src) {
+      document.getElementById('main-preview').src = src;
+    }
+    function saveProduct(goStore) {
+      const toast = document.getElementById('admin-toast');
+      toast.hidden = false;
+      setTimeout(() => {
+        toast.hidden = true;
+        if (goStore) window.location.href = '../product-details/ProductDetails.html?id=axis-y';
+      }, 1200);
+    }
+  </script>
+
+
+</body></html>

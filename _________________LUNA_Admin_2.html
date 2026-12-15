@@ -1,0 +1,373 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مدیریت محصولات — LUNA Admin</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="a37c8abe387a81ec===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-crimson': '#7B162C',
+        'brand-blush': '#F7D9DF',
+        'brand-cream': '#FAF5F2',
+        'success': '#1B6B43',
+        'on-success': '#FFFFFF',
+        'warning': '#8F5300',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#5A0019',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#7B162C',
+        'light-on-primary-container': '#FFDADB',
+        'light-secondary': '#7F525A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FEC2CC',
+        'light-on-secondary-container': '#321018',
+        'light-tertiary': '#451D13',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#603227',
+        'light-on-tertiary-container': '#FFDAD2',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F6',
+        'light-on-background': '#211A18',
+        'light-surface': '#FFF8F6',
+        'light-surface-dim': '#E6D7D3',
+        'light-surface-bright': '#FFF8F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF1ED',
+        'light-surface-container': '#FAEBE7',
+        'light-surface-container-high': '#F4E5E1',
+        'light-surface-container-highest': '#EEDFDC',
+        'light-on-surface': '#211A18',
+        'light-surface-variant': '#FADBDD',
+        'light-on-surface-variant': '#564143',
+        'light-outline': '#8A7172',
+        'light-outline-variant': '#DDC0C1',
+        'light-inverse-surface': '#372E2C',
+        'light-inverse-on-surface': '#FDEDEA',
+        'light-inverse-primary': '#FFB2B9',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#FFB2B9',
+        'dark-on-primary': '#66031E',
+        'dark-primary-container': '#7B162C',
+        'dark-on-primary-container': '#FFDADB',
+        'dark-secondary': '#F2B7C1',
+        'dark-on-secondary': '#4B252D',
+        'dark-secondary-container': '#673D45',
+        'dark-on-secondary-container': '#FFD9DE',
+        'dark-tertiary': '#FAB6A6',
+        'dark-on-tertiary': '#4E241A',
+        'dark-tertiary-container': '#603227',
+        'dark-on-tertiary-container': '#FFDAD2',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#191210',
+        'dark-on-background': '#EEDFDC',
+        'dark-surface': '#191210',
+        'dark-surface-dim': '#191210',
+        'dark-surface-bright': '#403735',
+        'dark-surface-container-lowest': '#130D0B',
+        'dark-surface-container-low': '#211A18',
+        'dark-surface-container': '#261E1C',
+        'dark-surface-container-high': '#302826',
+        'dark-surface-container-highest': '#3C3330',
+        'dark-on-surface': '#EEDFDC',
+        'dark-surface-variant': '#564143',
+        'dark-on-surface-variant': '#DDC0C1',
+        'dark-outline': '#A58A8C',
+        'dark-outline-variant': '#564143',
+        'dark-inverse-surface': '#EEDFDC',
+        'dark-inverse-on-surface': '#372E2C',
+        'dark-inverse-primary': '#A53749',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        '2xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Vazirmatn"', 'sans-serif'],
+        'headline': ['"Vazirmatn"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['36px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md-mobile': ['26px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'card-hover': '280ms',
+        'surface-enter': '320ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'card-hover': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex">
+
+    <!-- Desktop Sidebar -->
+    <aside class="w-64 shrink-0 bg-light-surface-container-lowest border-l border-light-outline-variant/60 min-h-screen hidden lg:flex flex-col justify-between">
+      <div class="p-6 flex flex-col gap-8">
+        <a href="../admin-dashboard/AdminDashboard.html" class="flex items-center gap-3 text-light-primary">
+          <svg width="26" height="26" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+            <circle cx="14" cy="14" r="13" stroke="currentColor" stroke-width="1.5"></circle>
+            <path d="M16.5 7.5C12.91 7.5 10 10.41 10 14C10 17.59 12.91 20.5 16.5 20.5C14.1 20.5 12.2 17.59 12.2 14C12.2 10.41 14.1 7.5 16.5 7.5Z" fill="currentColor"></path>
+          </svg>
+          <div class="flex flex-col">
+            <span class="font-headline text-headline-sm text-light-primary leading-tight">LUNA</span>
+            <span class="font-label text-label-md text-light-on-surface-variant">پنل مدیریت</span>
+          </div>
+        </a>
+        <nav aria-label="منوی مدیریت" class="flex flex-col gap-1.5">
+          <a href="../admin-dashboard/AdminDashboard.html" class="flex items-center gap-3 px-4 py-2.5 rounded-xl text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">dashboard</span><span>داشبورد</span>
+          </a>
+          <a href="../admin-products/AdminProducts.html" class="flex items-center gap-3 px-4 py-2.5 rounded-xl bg-light-primary text-light-on-primary font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">inventory_2</span><span>محصولات</span>
+          </a>
+          <a href="../admin-categories/AdminCategories.html" class="flex items-center gap-3 px-4 py-2.5 rounded-xl text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">category</span><span>دسته‌بندی‌ها</span>
+          </a>
+          <a href="../admin-orders/AdminOrders.html" class="flex items-center gap-3 px-4 py-2.5 rounded-xl text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">receipt_long</span><span>سفارش‌ها</span>
+          </a>
+          <a href="../admin-customers/AdminCustomers.html" class="flex items-center gap-3 px-4 py-2.5 rounded-xl text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">group</span><span>مشتریان</span>
+          </a>
+          <a href="../admin-discounts/AdminDiscounts.html" class="flex items-center gap-3 px-4 py-2.5 rounded-xl text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">sell</span><span>کدهای تخفیف</span>
+          </a>
+          <a href="../admin-content/AdminContent.html" class="flex items-center gap-3 px-4 py-2.5 rounded-xl text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">edit_document</span><span>محتوای سایت</span>
+          </a>
+          <a href="../admin-settings/AdminSettings.html" class="flex items-center gap-3 px-4 py-2.5 rounded-xl text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">settings</span><span>تنظیمات</span>
+          </a>
+          <a href="../admin-settings/AdminSettings.html?tab=seo" class="flex items-center gap-3 px-4 py-2.5 rounded-xl text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-lg">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">travel_explore</span><span>SEO</span>
+          </a>
+        </nav>
+      </div>
+      <div class="p-6 border-t border-light-outline-variant/50 flex flex-col gap-1.5">
+        <a href="../home/Home.html" class="flex items-center gap-3 px-4 py-2.5 rounded-xl text-light-primary hover:bg-light-surface-container font-label text-label-lg">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">storefront</span><span>مشاهده فروشگاه</span>
+        </a>
+        <a href="../auth/Auth.html" class="flex items-center gap-3 px-4 py-2.5 rounded-xl text-light-error hover:bg-light-error-container/40 font-label text-label-lg">
+          <span class="material-symbols-outlined text-[20px]" aria-hidden="true">logout</span><span>خروج</span>
+        </a>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <header class="sticky top-0 z-30 h-16 bg-light-surface border-b border-light-outline-variant/60 px-6 flex items-center justify-between gap-4">
+        <h1 class="font-headline text-headline-md text-light-on-surface">مدیریت محصولات</h1>
+        <a href="../admin-product-form/AdminProductForm.html" class="inline-flex items-center gap-1.5 rounded-full bg-light-primary text-light-on-primary px-5 py-2.5 font-label text-label-lg hover:bg-light-primary-container transition-colors">
+          <span class="material-symbols-outlined text-[18px]" aria-hidden="true">add</span>
+          <span>افزودن محصول</span>
+        </a>
+      </header>
+
+      <main class="flex-1 p-6 lg:p-8 flex flex-col gap-6 max-w-[1400px] w-full mx-auto">
+
+        <!-- Filters & Bulk Actions -->
+        <section class="rounded-2xl bg-light-surface-container-lowest border border-light-outline-variant/60 p-5 flex flex-col gap-4">
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
+            <label class="relative flex items-center lg:col-span-2">
+              <span class="material-symbols-outlined text-[20px] text-light-on-surface-variant absolute right-3.5 pointer-events-none" aria-hidden="true">search</span>
+              <input id="ap-search" type="search" placeholder="جستجو در نام یا کد محصول..." class="w-full rounded-full bg-light-surface-container-low border border-light-outline-variant pr-10 pl-4 py-2 text-body-md focus:border-light-primary focus:outline-none">
+            </label>
+            <select id="ap-cat" aria-label="فیلتر دسته" class="rounded-full bg-light-surface-container-low border border-light-outline-variant px-4 py-2 text-body-md focus:border-light-primary focus:outline-none">
+              <option value="all">همه دسته‌ها</option>
+              <option value="مراقبت پوست">مراقبت پوست</option>
+              <option value="مراقبت پوست و زیبایی">مراقبت پوست و زیبایی</option>
+              <option value="تجهیزات ورزشی SNPE">تجهیزات ورزشی SNPE</option>
+            </select>
+            <select id="ap-stock" aria-label="فیلتر موجودی" class="rounded-full bg-light-surface-container-low border border-light-outline-variant px-4 py-2 text-body-md focus:border-light-primary focus:outline-none">
+              <option value="all">همه موجودی‌ها</option>
+              <option value="in">موجود</option>
+              <option value="low">کم‌موجود</option>
+            </select>
+            <select id="ap-sort" aria-label="مرتب‌سازی" class="rounded-full bg-light-surface-container-low border border-light-outline-variant px-4 py-2 text-body-md focus:border-light-primary focus:outline-none">
+              <option value="default">مرتب‌سازی پیش‌فرض</option>
+              <option value="price-asc">ارزان‌ترین</option>
+              <option value="price-desc">گران‌ترین</option>
+            </select>
+          </div>
+
+          <div class="flex flex-wrap items-center justify-between gap-3 pt-2 border-t border-light-outline-variant/40">
+            <div class="flex items-center gap-2">
+              <select aria-label="عملیات گروهی" class="rounded-full bg-light-surface-container-low border border-light-outline-variant px-4 py-1.5 text-label-lg font-label">
+                <option>عملیات گروهی (Bulk Actions)</option>
+                <option>فعال‌سازی منتخب‌ها</option>
+                <option>غیرفعال‌سازی منتخب‌ها</option>
+                <option>حذف منتخب‌ها</option>
+              </select>
+              <button type="button" onclick="alert(&#39;عملیات گروهی به‌صورت نمایشی اعمال شد.&#39;)" class="rounded-full border border-light-outline-variant px-4 py-1.5 font-label text-label-lg hover:border-light-primary">اجرا</button>
+            </div>
+            <span id="ap-count" class="font-label text-label-md text-light-on-surface-variant tabular-nums">۴ محصول</span>
+          </div>
+        </section>
+
+        <!-- Desktop Table -->
+        <section class="hidden md:block rounded-2xl bg-light-surface-container-lowest border border-light-outline-variant/60 overflow-hidden">
+          <div class="overflow-x-auto">
+            <table class="w-full text-right border-collapse">
+              <thead>
+                <tr class="bg-light-surface-container-low border-b border-light-outline-variant/60 font-label text-label-md text-light-on-surface-variant">
+                  <th class="p-4 w-10"><input type="checkbox" aria-label="انتخاب همه" class="rounded text-light-primary"></th>
+                  <th class="p-4">تصویر</th>
+                  <th class="p-4">نام</th>
+                  <th class="p-4">دسته</th>
+                  <th class="p-4">قیمت</th>
+                  <th class="p-4">تخفیف</th>
+                  <th class="p-4">موجودی</th>
+                  <th class="p-4">وضعیت</th>
+                  <th class="p-4">عملیات</th>
+                </tr>
+              </thead>
+              <tbody id="ap-tbody" class="divide-y divide-light-outline-variant/40 font-body text-body-md"></tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- Mobile Cards -->
+        <section id="ap-mobile" class="md:hidden flex flex-col gap-3"></section>
+      </main>
+    </div>
+  </div>
+
+  <script data-stitch-original-script="f958157fdddc6849===../../images/prod_axisy_serum.jpg|||c309816ae0f60a89===../../images/prod_dralthea_cream.jpg|||10b49d65e66521fe===../../images/prod_bblab_collagen.jpg|||ba87fedde56566ad===../../images/prod_snpe_pillow.jpg">
+    const PRODUCTS = [
+      { id: 'axis-y', name: 'سرم اکسیس وای (AXIS-Y)', cat: 'مراقبت پوست', price: 2980000, discount: 'ندارد', stock: 12, status: 'فعال', img: 'https://lh3.googleusercontent.com/aida/ALJJyrBywjIl0vIeRKxCUqwZeJLZJ2XUT6BMaP6hnSPXilIHgaH7LlUdt8LMj4ncOjJpaWpAdsmcJyfIGrPU0OiIvp8sGUNO-ATQ3KzYX0uMYueHswYpek74VoWQvhuR1OTLwabzWi-1aUgYb9i170NOug5_l92Z5O4qZo6TzNcrS13nqA86b-9h1P5QJNsyCgS9mWKnWHc7ymXUFiUFlcAvUbFukZ0l1BP6J7W1X4dBtB_0QjEKGEgQGN_R' },
+      { id: 'dr-althea', name: 'کرم ترمیم‌کننده پوست Dr. Althea 345', cat: 'مراقبت پوست', price: 4900000, discount: 'ندارد', stock: 3, status: 'کم‌موجود', img: 'https://lh3.googleusercontent.com/aida/ALJJyrDlkvecHxoTmw_Zyf5usaAJQ5fFKN4FcvUbFLhIzffLfyT1g8Wamzyjq-Tci5KInjjYLrXTgRkM2_Gvp4OUEtJqJEHteXUPjeU54E7XkTvuGbcv19klZBR5QYoFfF1u3eAKrs1TpeUKhCymPYT2s-zhZsGacbHf0ZLWEtgt18w_KbMx6LaeMyw2kSARMGC-MOaD3JjTPF6p7PS0lXf1MZi4EFU8Pky4o9dD7c_1Jm-YMnG8EtYTfbtJHxsEzw' },
+      { id: 'bb-lab', name: 'کلاژن خوراکی کره‌ای BB LAB', cat: 'مراقبت پوست و زیبایی', price: 3000000, discount: 'ندارد', stock: 8, status: 'فعال', img: 'https://lh3.googleusercontent.com/aida/ALJJyrBcA2_dGSnb7mhoxLK46mBXd7subQniIiWMXXo1oD7jIgdgczgn3B7vJY37L6Evw3OoGVJuHHoLnCrlllVTPtQDg1vwk94k032cdLu111HpUDrnbSxZpcP4Xs_DoFlpTQbyZlZlITYrzEfRMBb7jzFURA4IsYBI7JRGmXRbSn0e00QGejubS9b2bEkFKujDoc-j9wo4YdgLgF-3BjGnGs1_xaaxT-UB6u6Mrwj4qBYBEA-36RpKdK_nCixjHA' },
+      { id: 'snpe-pillow', name: 'بالش موج‌دار SNPE', cat: 'تجهیزات ورزشی SNPE', price: 2900000, discount: 'ندارد', stock: 2, status: 'کم‌موجود', img: 'https://lh3.googleusercontent.com/aida/ALJJyrDALkrt6ALIFneBt5WpC146Ihmbd9P6vEV84nIhM1eP9GX4m8MwDrQHLVj5vEVaKS8B2i9A4W5aXTAV5Cx7Tt-5ftQdcbnO_pCuNSv6uZvjI97a1mO-DdvYsdqVSxGtKXma71EutSkax0sK9cLT6AHDQol67YSDpediMbSesKBb0YGEB8JMqWzXyESj1E8qjy0151V4KqEa7M4JX2uB7xFZIeihpFw3k9X5e01jwRRh91IJeFUJLv1Z7w' }
+    ];
+
+    function render() {
+      const q = document.getElementById('ap-search').value.trim().toLowerCase();
+      const cat = document.getElementById('ap-cat').value;
+      const stock = document.getElementById('ap-stock').value;
+      const sort = document.getElementById('ap-sort').value;
+
+      let list = PRODUCTS.filter(p =>
+        (!q || p.name.toLowerCase().includes(q)) &&
+        (cat === 'all' || p.cat === cat) &&
+        (stock === 'all' || (stock === 'low' ? p.stock <= 3 : p.stock > 3))
+      );
+      if (sort === 'price-asc') list.sort((a, b) => a.price - b.price);
+      if (sort === 'price-desc') list.sort((a, b) => b.price - a.price);
+
+      document.getElementById('ap-count').textContent = list.length.toLocaleString('fa-IR') + ' محصول';
+
+      document.getElementById('ap-tbody').innerHTML = list.map(p => `
+        <tr class="hover:bg-light-surface-container-low/60">
+          <td class="p-4"><input type="checkbox" aria-label="انتخاب ${p.name}" class="rounded text-light-primary"></td>
+          <td class="p-4"><img src="${p.img}" alt="${p.name}" class="w-12 h-12 rounded-lg object-cover bg-light-surface-container-low"></td>
+          <td class="p-4 font-headline text-title-md text-light-on-surface">${p.name}</td>
+          <td class="p-4 text-light-on-surface-variant">${p.cat}</td>
+          <td class="p-4 tabular-nums">${p.price.toLocaleString('fa-IR')} تومان</td>
+          <td class="p-4 text-light-on-surface-variant">${p.discount}</td>
+          <td class="p-4 tabular-nums">${p.stock.toLocaleString('fa-IR')} عدد</td>
+          <td class="p-4">
+            <span class="rounded-full px-3 py-1 font-label text-label-md ${p.stock <= 3 ? 'bg-light-secondary-container text-light-on-secondary-container' : 'bg-success/15 text-success'}">${p.status}</span>
+          </td>
+          <td class="p-4">
+            <div class="flex items-center gap-2">
+              <a href="../admin-product-form/AdminProductForm.html" class="rounded-full border border-light-outline-variant px-3 py-1 font-label text-label-md hover:border-light-primary">ویرایش</a>
+              <a href="../product-details/ProductDetails.html?id=${p.id}" class="rounded-full border border-light-outline-variant px-3 py-1 font-label text-label-md text-light-primary hover:border-light-primary">مشاهده</a>
+              <button type="button" onclick="alert('حذف محصول در نسخه آزمایشی غیرفعال است.')" class="rounded-full px-2.5 py-1 font-label text-label-md text-light-error hover:bg-light-error-container/40">حذف</button>
+            </div>
+          </td>
+        </tr>
+      `).join('');
+
+      document.getElementById('ap-mobile').innerHTML = list.map(p => `
+        <article class="rounded-2xl bg-light-surface-container-lowest border border-light-outline-variant/60 p-4 flex flex-col gap-3">
+          <div class="flex items-center gap-3">
+            <img src="${p.img}" alt="${p.name}" class="w-16 h-16 rounded-xl object-cover">
+            <div class="flex-1">
+              <div class="font-headline text-title-md text-light-on-surface">${p.name}</div>
+              <div class="font-label text-label-md text-light-on-surface-variant">${p.cat}</div>
+              <div class="font-label text-label-lg text-light-primary tabular-nums mt-1">${p.price.toLocaleString('fa-IR')} تومان</div>
+            </div>
+          </div>
+          <div class="flex items-center justify-between pt-2 border-t border-light-outline-variant/40">
+            <span class="font-label text-label-md tabular-nums">موجودی: ${p.stock.toLocaleString('fa-IR')}</span>
+            <div class="flex items-center gap-2">
+              <a href="../admin-product-form/AdminProductForm.html" class="rounded-full border border-light-outline-variant px-3 py-1 font-label text-label-md">ویرایش</a>
+              <a href="../product-details/ProductDetails.html?id=${p.id}" class="rounded-full bg-light-primary text-light-on-primary px-3 py-1 font-label text-label-md">مشاهده</a>
+            </div>
+          </div>
+        </article>
+      `).join('');
+    }
+
+    ['ap-search', 'ap-cat', 'ap-stock', 'ap-sort'].forEach(id => {
+      document.getElementById(id).addEventListener('input', render);
+      document.getElementById(id).addEventListener('change', render);
+    });
+    render();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,383 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مدیریت محتوای سایت — LUNA Admin</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="a37c8abe387a81ec===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-crimson': '#7B162C',
+        'brand-blush': '#F7D9DF',
+        'brand-cream': '#FAF5F2',
+        'success': '#1B6B43',
+        'on-success': '#FFFFFF',
+        'warning': '#8F5300',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#5A0019',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#7B162C',
+        'light-on-primary-container': '#FFDADB',
+        'light-secondary': '#7F525A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FEC2CC',
+        'light-on-secondary-container': '#321018',
+        'light-tertiary': '#451D13',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#603227',
+        'light-on-tertiary-container': '#FFDAD2',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F6',
+        'light-on-background': '#211A18',
+        'light-surface': '#FFF8F6',
+        'light-surface-dim': '#E6D7D3',
+        'light-surface-bright': '#FFF8F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF1ED',
+        'light-surface-container': '#FAEBE7',
+        'light-surface-container-high': '#F4E5E1',
+        'light-surface-container-highest': '#EEDFDC',
+        'light-on-surface': '#211A18',
+        'light-surface-variant': '#FADBDD',
+        'light-on-surface-variant': '#564143',
+        'light-outline': '#8A7172',
+        'light-outline-variant': '#DDC0C1',
+        'light-inverse-surface': '#372E2C',
+        'light-inverse-on-surface': '#FDEDEA',
+        'light-inverse-primary': '#FFB2B9',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#FFB2B9',
+        'dark-on-primary': '#66031E',
+        'dark-primary-container': '#7B162C',
+        'dark-on-primary-container': '#FFDADB',
+        'dark-secondary': '#F2B7C1',
+        'dark-on-secondary': '#4B252D',
+        'dark-secondary-container': '#673D45',
+        'dark-on-secondary-container': '#FFD9DE',
+        'dark-tertiary': '#FAB6A6',
+        'dark-on-tertiary': '#4E241A',
+        'dark-tertiary-container': '#603227',
+        'dark-on-tertiary-container': '#FFDAD2',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#191210',
+        'dark-on-background': '#EEDFDC',
+        'dark-surface': '#191210',
+        'dark-surface-dim': '#191210',
+        'dark-surface-bright': '#403735',
+        'dark-surface-container-lowest': '#130D0B',
+        'dark-surface-container-low': '#211A18',
+        'dark-surface-container': '#261E1C',
+        'dark-surface-container-high': '#302826',
+        'dark-surface-container-highest': '#3C3330',
+        'dark-on-surface': '#EEDFDC',
+        'dark-surface-variant': '#564143',
+        'dark-on-surface-variant': '#DDC0C1',
+        'dark-outline': '#A58A8C',
+        'dark-outline-variant': '#564143',
+        'dark-inverse-surface': '#EEDFDC',
+        'dark-inverse-on-surface': '#372E2C',
+        'dark-inverse-primary': '#A53749',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        '2xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Vazirmatn"', 'sans-serif'],
+        'headline': ['"Vazirmatn"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['36px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md-mobile': ['26px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'card-hover': '280ms',
+        'surface-enter': '320ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'card-hover': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div class="min-h-screen flex">
+
+    <!-- Desktop Sidebar -->
+    <aside class="w-64 shrink-0 bg-light-surface-container-lowest border-l border-light-outline-variant/60 min-h-screen hidden lg:flex flex-col justify-between">
+      <div class="p-6 flex flex-col gap-8">
+        <a href="../admin-dashboard/AdminDashboard.html" class="flex items-center gap-3 text-light-primary">
+          <svg width="26" height="26" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+            <circle cx="14" cy="14" r="13" stroke="currentColor" stroke-width="1.5"></circle>
+            <path d="M16.5 7.5C12.91 7.5 10 10.41 10 14C10 17.59 12.91 20.5 16.5 20.5C14.1 20.5 12.2 17.59 12.2 14C12.2 10.41 14.1 7.5 16.5 7.5Z" fill="currentColor"></path>
+          </svg>
+          <div class="flex flex-col">
+            <span class="font-headline text-headline-sm text-light-primary leading-tight">LUNA</span>
+            <span class="font-label text-label-md text-light-on-surface-variant">پنل مدیریت</span>
+          </div>
+        </a>
+        <nav aria-label="منوی مدیریت" class="flex flex-col gap-1.5">
+          <a href="../admin-dashboard/AdminDashboard.html" class="flex items-center gap-3 px-4 py-2.5 rounded-xl text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-lg"><span class="material-symbols-outlined text-[20px]">dashboard</span><span>داشبورد</span></a>
+          <a href="../admin-products/AdminProducts.html" class="flex items-center gap-3 px-4 py-2.5 rounded-xl text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-lg"><span class="material-symbols-outlined text-[20px]">inventory_2</span><span>محصولات</span></a>
+          <a href="../admin-categories/AdminCategories.html" class="flex items-center gap-3 px-4 py-2.5 rounded-xl text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-lg"><span class="material-symbols-outlined text-[20px]">category</span><span>دسته‌بندی‌ها</span></a>
+          <a href="../admin-orders/AdminOrders.html" class="flex items-center gap-3 px-4 py-2.5 rounded-xl text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-lg"><span class="material-symbols-outlined text-[20px]">receipt_long</span><span>سفارش‌ها</span></a>
+          <a href="../admin-customers/AdminCustomers.html" class="flex items-center gap-3 px-4 py-2.5 rounded-xl text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-lg"><span class="material-symbols-outlined text-[20px]">group</span><span>مشتریان</span></a>
+          <a href="../admin-discounts/AdminDiscounts.html" class="flex items-center gap-3 px-4 py-2.5 rounded-xl text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-lg"><span class="material-symbols-outlined text-[20px]">sell</span><span>کدهای تخفیف</span></a>
+          <a href="../admin-content/AdminContent.html" class="flex items-center gap-3 px-4 py-2.5 rounded-xl bg-light-primary text-light-on-primary font-label text-label-lg"><span class="material-symbols-outlined text-[20px]">edit_document</span><span>محتوای سایت</span></a>
+          <a href="../admin-settings/AdminSettings.html" class="flex items-center gap-3 px-4 py-2.5 rounded-xl text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-lg"><span class="material-symbols-outlined text-[20px]">settings</span><span>تنظیمات</span></a>
+          <a href="../admin-settings/AdminSettings.html?tab=seo" class="flex items-center gap-3 px-4 py-2.5 rounded-xl text-light-on-surface-variant hover:bg-light-surface-container font-label text-label-lg"><span class="material-symbols-outlined text-[20px]">travel_explore</span><span>SEO</span></a>
+        </nav>
+      </div>
+      <div class="p-6 border-t border-light-outline-variant/50 flex flex-col gap-1.5">
+        <a href="../home/Home.html" class="flex items-center gap-3 px-4 py-2.5 rounded-xl text-light-primary hover:bg-light-surface-container font-label text-label-lg"><span class="material-symbols-outlined text-[20px]">storefront</span><span>مشاهده فروشگاه</span></a>
+        <a href="../auth/Auth.html" class="flex items-center gap-3 px-4 py-2.5 rounded-xl text-light-error hover:bg-light-error-container/40 font-label text-label-lg"><span class="material-symbols-outlined text-[20px]">logout</span><span>خروج</span></a>
+      </div>
+    </aside>
+
+    <!-- Main Content -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <header class="sticky top-0 z-30 h-16 bg-light-surface border-b border-light-outline-variant/60 px-6 flex items-center justify-between">
+        <h1 class="font-headline text-headline-md text-light-on-surface">مدیریت محتوای سایت</h1>
+        <button type="button" onclick="saveContent()" class="rounded-full bg-light-primary text-light-on-primary px-6 py-2 font-label text-label-lg hover:bg-light-primary-container transition-colors">
+          انتشار تغییرات محتوا
+        </button>
+      </header>
+
+      <main class="flex-1 p-6 lg:p-8 flex flex-col gap-6 max-w-[1280px] w-full mx-auto">
+        <div class="rounded-xl bg-light-surface-container-low border border-light-outline-variant/50 p-4 flex items-center gap-3">
+          <span class="material-symbols-outlined text-light-primary" aria-hidden="true">info</span>
+          <p class="font-body text-body-md text-light-on-surface-variant">
+            از این بخش می‌توانید متون و تصاویر بخش‌های صفحه اصلی فروشگاه را بدون تغییر در ساختار Design System ویرایش کنید.
+          </p>
+        </div>
+
+        <!-- Section Tabs -->
+        <div role="tablist" class="flex flex-wrap items-center gap-2 p-1.5 rounded-2xl bg-light-surface-container">
+          <button type="button" data-csec="hero" class="csec-tab rounded-full bg-light-primary text-light-on-primary px-4 py-2 font-label text-label-lg">Hero</button>
+          <button type="button" data-csec="camp1" class="csec-tab rounded-full text-light-on-surface-variant px-4 py-2 font-label text-label-lg">Campaign اول</button>
+          <button type="button" data-csec="camp2" class="csec-tab rounded-full text-light-on-surface-variant px-4 py-2 font-label text-label-lg">Campaign دوم</button>
+          <button type="button" data-csec="featured" class="csec-tab rounded-full text-light-on-surface-variant px-4 py-2 font-label text-label-lg">محصولات منتخب</button>
+          <button type="button" data-csec="about" class="csec-tab rounded-full text-light-on-surface-variant px-4 py-2 font-label text-label-lg">درباره ما و تماس</button>
+          <button type="button" data-csec="faq" class="csec-tab rounded-full text-light-on-surface-variant px-4 py-2 font-label text-label-lg">FAQ و Footer</button>
+        </div>
+
+        <!-- Hero Editor -->
+        <section id="sec-hero" class="csec-panel rounded-2xl bg-light-surface-container-lowest border border-light-outline-variant/60 p-6 flex flex-col gap-5">
+          <h2 class="font-headline text-headline-sm text-light-on-surface">بخش Hero صفحه اصلی</h2>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <label class="flex flex-col gap-2">
+              <span class="font-label text-label-lg">عنوان اصلی</span>
+              <input type="text" value="زیبایی در سلامت است." class="w-full rounded DEFAULT border border-light-outline-variant px-4 py-2.5 text-body-md">
+            </label>
+            <label class="flex flex-col gap-2">
+              <span class="font-label text-label-lg">متن دکمه اصلی (CTA)</span>
+              <input type="text" value="مشاهده محصولات" class="w-full rounded DEFAULT border border-light-outline-variant px-4 py-2.5 text-body-md">
+            </label>
+          </div>
+          <label class="flex flex-col gap-2">
+            <span class="font-label text-label-lg">توضیح معرفی</span>
+            <textarea rows="2" class="w-full rounded DEFAULT border border-light-outline-variant px-4 py-2.5 text-body-md">با مجموعه‌ای منتخب از محصولات مراقبت پوست و زیبایی کره‌ای، تجربه‌ای متفاوت از مراقبت و رسیدگی به خود را آغاز کنید.</textarea>
+          </label>
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+            <label class="flex flex-col gap-2">
+              <span class="font-label text-label-lg">لینک CTA</span>
+              <input type="text" value="/catalog" dir="ltr" class="w-full rounded DEFAULT border border-light-outline-variant px-4 py-2.5 font-mono text-mono-sm text-left">
+            </label>
+            <div class="flex items-center gap-4">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAG3SSKNRCzXhiHZv73OemrSyQ3z8tWxOd9f7uEKTsPxBw0wB7BBT9MBIG6GWoTT4mSeeYsBLMdxb0aJ42F_n8CBCK47ebrcdUSzrW0wIOg6XdRI3s82VV4MueSW0xUiFTdgdC1qU9iGiy9cLzq0QBoGkft2ZVhMIsiZLLWUykYcipNKreT7d0oa5FxjEBJSYzXn9l5Tj9_Czw6U1S0al3LUruUajc5xsjsWvTrugp-DeDrDV4" alt="تصویر Hero" class="w-24 h-14 rounded-lg object-cover border border-light-outline-variant" data-stitch-original-src="66dbe8879bd0a83f===../../images/hero_kbeauty.jpg">
+              <button type="button" class="rounded-full border border-light-outline-variant px-4 py-2 font-label text-label-lg hover:border-light-primary">تغییر تصویر Hero</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Campaign 1 Editor -->
+        <section id="sec-camp1" hidden class="csec-panel rounded-2xl bg-light-surface-container-lowest border border-light-outline-variant/60 p-6 flex flex-col gap-5">
+          <h2 class="font-headline text-headline-sm text-light-on-surface">Campaign تبلیغاتی اول</h2>
+          <label class="flex flex-col gap-2">
+            <span class="font-label text-label-lg">عنوان</span>
+            <input type="text" value="راز پوستی شفاف، از مراقبت درست شروع می‌شود." class="w-full rounded DEFAULT border border-light-outline-variant px-4 py-2.5 text-body-md">
+          </label>
+          <label class="flex flex-col gap-2">
+            <span class="font-label text-label-lg">متن کمپین</span>
+            <textarea rows="3" class="w-full rounded DEFAULT border border-light-outline-variant px-4 py-2.5 text-body-md">با محصولات منتخب مراقبت پوستی کره‌ای، زیبایی طبیعی پوستت را کشف کن. از سرم‌های مراقبتی و روشن‌کننده تا کرم‌های ترمیم‌کننده، انتخاب‌هایی برای داشتن پوستی شاداب، سالم و درخشان.</textarea>
+          </label>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <label class="flex flex-col gap-2">
+              <span class="font-label text-label-lg">دسته / محصول مرتبط</span>
+              <select class="w-full rounded DEFAULT border border-light-outline-variant px-4 py-2.5 text-body-md">
+                <option selected>محصولات مراقبت پوست</option>
+                <option>سرم اکسیس وای (AXIS-Y)</option>
+              </select>
+            </label>
+            <label class="flex flex-col gap-2">
+              <span class="font-label text-label-lg">متن دکمه (CTA)</span>
+              <input type="text" value="مشاهده محصولات مراقبت پوست" class="w-full rounded DEFAULT border border-light-outline-variant px-4 py-2.5 text-body-md">
+            </label>
+          </div>
+        </section>
+
+        <!-- Campaign 2 Editor -->
+        <section id="sec-camp2" hidden class="csec-panel rounded-2xl bg-light-surface-container-lowest border border-light-outline-variant/60 p-6 flex flex-col gap-5">
+          <h2 class="font-headline text-headline-sm text-light-on-surface">Campaign تبلیغاتی دوم</h2>
+          <label class="flex flex-col gap-2">
+            <span class="font-label text-label-lg">عنوان</span>
+            <input type="text" value="زیبایی، فراتر از مراقبت روزانه است." class="w-full rounded DEFAULT border border-light-outline-variant px-4 py-2.5 text-body-md">
+          </label>
+          <label class="flex flex-col gap-2">
+            <span class="font-label text-label-lg">متن کمپین</span>
+            <textarea rows="3" class="w-full rounded DEFAULT border border-light-outline-variant px-4 py-2.5 text-body-md">با مجموعه‌ای از محصولات منتخب زیبایی، ابزارهای برقی مراقبتی و محصولات آرایشی، تجربه‌ای متفاوت از رسیدگی به خودت داشته باش.</textarea>
+          </label>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <label class="flex flex-col gap-2">
+              <span class="font-label text-label-lg">دسته مرتبط</span>
+              <select class="w-full rounded DEFAULT border border-light-outline-variant px-4 py-2.5 text-body-md">
+                <option selected>محصولات آرایشی و ابزارهای برقی زیبایی</option>
+              </select>
+            </label>
+            <label class="flex flex-col gap-2">
+              <span class="font-label text-label-lg">متن دکمه (CTA)</span>
+              <input type="text" value="کشف محصولات" class="w-full rounded DEFAULT border border-light-outline-variant px-4 py-2.5 text-body-md">
+            </label>
+          </div>
+        </section>
+
+        <!-- Featured Products -->
+        <section id="sec-featured" hidden class="csec-panel rounded-2xl bg-light-surface-container-lowest border border-light-outline-variant/60 p-6 flex flex-col gap-4">
+          <h2 class="font-headline text-headline-sm text-light-on-surface">محصولات منتخب صفحه اصلی</h2>
+          <label class="flex flex-col gap-2">
+            <span class="font-label text-label-lg">تیتر بخش</span>
+            <input type="text" value="انتخاب‌های ویژه لونا" class="w-full rounded DEFAULT border border-light-outline-variant px-4 py-2.5 text-body-md">
+          </label>
+          <div class="flex flex-col gap-2 pt-2">
+            <label class="flex items-center gap-3"><input type="checkbox" checked class="rounded text-light-primary"><span>سرم اکسیس وای (AXIS-Y)</span></label>
+            <label class="flex items-center gap-3"><input type="checkbox" checked class="rounded text-light-primary"><span>کرم ترمیم‌کننده پوست Dr. Althea 345</span></label>
+            <label class="flex items-center gap-3"><input type="checkbox" checked class="rounded text-light-primary"><span>کلاژن خوراکی کره‌ای BB LAB</span></label>
+            <label class="flex items-center gap-3"><input type="checkbox" checked class="rounded text-light-primary"><span>بالش موج‌دار SNPE</span></label>
+          </div>
+        </section>
+
+        <!-- About & Contact -->
+        <section id="sec-about" hidden class="csec-panel rounded-2xl bg-light-surface-container-lowest border border-light-outline-variant/60 p-6 flex flex-col gap-4">
+          <h2 class="font-headline text-headline-sm text-light-on-surface">درباره ما و اطلاعات تماس</h2>
+          <label class="flex flex-col gap-2">
+            <span class="font-label text-label-lg">متن درباره ما</span>
+            <textarea rows="4" class="w-full rounded DEFAULT border border-light-outline-variant px-4 py-2.5 text-body-md">لونا با هدف ارائه محصولات منتخب زیبایی و مراقبت شخصی فعالیت می‌کند. ما مجموعه‌ای از محصولات مراقبت پوست و مو، محصولات آرایشی، ابزارهای برقی زیبایی و محصولات محبوب کره‌ای را گردآوری کرده‌ایم.</textarea>
+          </label>
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <label class="flex flex-col gap-2">
+              <span class="font-label text-label-lg">تلگرام پشتیبانی و خرید</span>
+              <input type="text" value="https://t.me/Lunaloop01" dir="ltr" class="w-full rounded DEFAULT border border-light-outline-variant px-4 py-2.5 font-mono text-mono-sm text-left">
+            </label>
+            <label class="flex flex-col gap-2">
+              <span class="font-label text-label-lg">ایمیل فروشگاه</span>
+              <input type="email" value="Asu961072@gmail.com" dir="ltr" class="w-full rounded DEFAULT border border-light-outline-variant px-4 py-2.5 font-mono text-mono-sm text-left">
+            </label>
+          </div>
+        </section>
+
+        <!-- FAQ & Footer -->
+        <section id="sec-faq" hidden class="csec-panel rounded-2xl bg-light-surface-container-lowest border border-light-outline-variant/60 p-6 flex flex-col gap-4">
+          <h2 class="font-headline text-headline-sm text-light-on-surface">پرسش‌های متداول (FAQ) و Footer</h2>
+          <label class="flex flex-col gap-2">
+            <span class="font-label text-label-lg">متن کپی‌رایت و توضیح Footer</span>
+            <input type="text" value="فروشگاه اینترنتی لونا (LUNA) — مشخصات دقیق و موجودی پیش از ثبت نهایی توسط فروشگاه تأیید می‌شود." class="w-full rounded DEFAULT border border-light-outline-variant px-4 py-2.5 text-body-md">
+          </label>
+          <div class="p-4 rounded-xl bg-light-surface-container-low flex items-center justify-between">
+            <span class="font-label text-label-lg">۵ پرسش متداول فعال در صفحه اصلی</span>
+            <span class="font-label text-label-md text-light-primary">قابل ویرایش</span>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <div id="content-toast" hidden role="status" class="fixed bottom-6 left-6 z-50 rounded-full bg-light-inverse-surface text-light-inverse-on-surface px-5 py-3 shadow-lg flex items-center gap-3">
+    <span class="material-symbols-outlined text-[18px] text-light-inverse-primary">check_circle</span>
+    <span class="font-label text-label-lg">تغییرات محتوا به‌صورت نمایشی ذخیره شد</span>
+  </div>
+
+  <script>
+    document.querySelectorAll('.csec-tab').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const target = btn.dataset.csec;
+        document.querySelectorAll('.csec-tab').forEach(b => {
+          const active = b.dataset.csec === target;
+          b.className = active
+            ? 'csec-tab rounded-full bg-light-primary text-light-on-primary px-4 py-2 font-label text-label-lg'
+            : 'csec-tab rounded-full text-light-on-surface-variant px-4 py-2 font-label text-label-lg';
+        });
+        document.querySelectorAll('.csec-panel').forEach(p => {
+          p.hidden = p.id !== 'sec-' + target;
+        });
+      });
+    });
+
+    function saveContent() {
+      const t = document.getElementById('content-toast');
+      t.hidden = false;
+      setTimeout(() => { t.hidden = true; }, 2400);
+    }
+  </script>
+
+
+</body></html>

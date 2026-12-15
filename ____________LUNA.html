@@ -1,0 +1,788 @@
+<!DOCTYPE html><html lang="fa" dir="rtl"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>لونا (LUNA) — زیبایی در سلامت است</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="a37c8abe387a81ec===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-crimson': '#7B162C',
+        'brand-blush': '#F7D9DF',
+        'brand-cream': '#FAF5F2',
+        'success': '#1B6B43',
+        'on-success': '#FFFFFF',
+        'warning': '#8F5300',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#5A0019',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#7B162C',
+        'light-on-primary-container': '#FFDADB',
+        'light-secondary': '#7F525A',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FEC2CC',
+        'light-on-secondary-container': '#321018',
+        'light-tertiary': '#451D13',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#603227',
+        'light-on-tertiary-container': '#FFDAD2',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F6',
+        'light-on-background': '#211A18',
+        'light-surface': '#FFF8F6',
+        'light-surface-dim': '#E6D7D3',
+        'light-surface-bright': '#FFF8F6',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF1ED',
+        'light-surface-container': '#FAEBE7',
+        'light-surface-container-high': '#F4E5E1',
+        'light-surface-container-highest': '#EEDFDC',
+        'light-on-surface': '#211A18',
+        'light-surface-variant': '#FADBDD',
+        'light-on-surface-variant': '#564143',
+        'light-outline': '#8A7172',
+        'light-outline-variant': '#DDC0C1',
+        'light-inverse-surface': '#372E2C',
+        'light-inverse-on-surface': '#FDEDEA',
+        'light-inverse-primary': '#FFB2B9',
+        'light-shadow': '#000000',
+        'light-scrim': '#000000',
+        'dark-primary': '#FFB2B9',
+        'dark-on-primary': '#66031E',
+        'dark-primary-container': '#7B162C',
+        'dark-on-primary-container': '#FFDADB',
+        'dark-secondary': '#F2B7C1',
+        'dark-on-secondary': '#4B252D',
+        'dark-secondary-container': '#673D45',
+        'dark-on-secondary-container': '#FFD9DE',
+        'dark-tertiary': '#FAB6A6',
+        'dark-on-tertiary': '#4E241A',
+        'dark-tertiary-container': '#603227',
+        'dark-on-tertiary-container': '#FFDAD2',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#191210',
+        'dark-on-background': '#EEDFDC',
+        'dark-surface': '#191210',
+        'dark-surface-dim': '#191210',
+        'dark-surface-bright': '#403735',
+        'dark-surface-container-lowest': '#130D0B',
+        'dark-surface-container-low': '#211A18',
+        'dark-surface-container': '#261E1C',
+        'dark-surface-container-high': '#302826',
+        'dark-surface-container-highest': '#3C3330',
+        'dark-on-surface': '#EEDFDC',
+        'dark-surface-variant': '#564143',
+        'dark-on-surface-variant': '#DDC0C1',
+        'dark-outline': '#A58A8C',
+        'dark-outline-variant': '#564143',
+        'dark-inverse-surface': '#EEDFDC',
+        'dark-inverse-on-surface': '#372E2C',
+        'dark-inverse-primary': '#A53749',
+        'dark-shadow': '#000000',
+        'dark-scrim': '#000000',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        '2xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section-sm': '48px',
+        'section-lg': '80px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Vazirmatn"', 'sans-serif'],
+        'headline': ['"Vazirmatn"', 'sans-serif'],
+        'title': ['"Vazirmatn"', 'sans-serif'],
+        'body': ['"Vazirmatn"', 'sans-serif'],
+        'label': ['"Vazirmatn"', 'sans-serif'],
+        'mono': ['"JetBrains Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['48px', { lineHeight: '62px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['30px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md': ['36px', { lineHeight: '48px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'display-md-mobile': ['26px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-lg': ['28px', { lineHeight: '38px', letterSpacing: '0px', fontWeight: '700' }],
+        'headline-md': ['22px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+        'headline-sm': ['18px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+        'mono-sm': ['12px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'card-hover': '280ms',
+        'surface-enter': '320ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'card-hover': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'card-hover': 'cubic-bezier(0.22, 1, 0.36, 1)',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&amp;family=JetBrains+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-secondary-container selection:text-light-on-secondary-container">
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Shared Header -->
+    <header class="sticky top-0 z-40 bg-light-surface border-b border-light-outline-variant/60">
+      <div class="max-w-[1280px] mx-auto px-6 h-16 flex items-center justify-between gap-4">
+        <div class="flex items-center gap-8">
+          <a href="../home/Home.html" class="flex items-center gap-2.5 text-light-primary focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary rounded-sm">
+            <svg width="26" height="26" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+              <circle cx="14" cy="14" r="13" stroke="currentColor" stroke-width="1.5"></circle>
+              <path d="M16.5 7.5C12.91 7.5 10 10.41 10 14C10 17.59 12.91 20.5 16.5 20.5C14.1 20.5 12.2 17.59 12.2 14C12.2 10.41 14.1 7.5 16.5 7.5Z" fill="currentColor"></path>
+            </svg>
+            <span data-design-text-token="headline-sm" class="font-headline text-headline-sm tracking-tight text-light-primary">LUNA</span>
+          </a>
+
+          <nav aria-label="ناوبری اصلی" class="hidden md:flex items-center gap-6">
+            <a href="../home/Home.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-primary">صفحه اصلی</a>
+            <a href="../catalog/Catalog.html" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">محصولات</a>
+            <a href="../catalog/Catalog.html?cat=skincare" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">مراقبت پوست</a>
+            <a href="../catalog/Catalog.html?cat=snpe" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">تجهیزات SNPE</a>
+            <a href="#about" data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant hover:text-light-primary transition-colors duration-state-change">درباره لونا</a>
+          </nav>
+        </div>
+
+        <div class="flex items-center gap-3">
+          <a href="../catalog/Catalog.html" aria-label="جستجوی محصولات" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">search</span>
+          </a>
+          <a href="../account/Account.html" aria-label="حساب کاربری" class="inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface hover:bg-light-surface-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">person</span>
+          </a>
+          <a href="../auth/Auth.html" data-design-text-token="label-lg" class="hidden sm:inline-flex items-center justify-center rounded-full border border-light-outline-variant px-4 py-2 font-label text-label-lg text-light-on-surface hover:border-light-primary hover:text-light-primary transition-colors duration-state-change">
+            ورود / ثبت‌نام
+          </a>
+          <a href="../cart/Cart.html" aria-label="سبد خرید" class="relative inline-flex items-center justify-center w-10 h-10 rounded-full bg-light-surface-container text-light-on-surface hover:bg-light-secondary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-[20px]" aria-hidden="true">shopping_bag</span>
+            <span id="header-cart-badge" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="absolute -top-1 -left-1 inline-flex items-center justify-center min-w-[20px] h-[20px] px-1 rounded-full bg-light-primary text-light-on-primary tabular-nums">
+              <span data-design-text-token="label-md" class="font-label text-label-md">۲</span>
+            </span>
+          </a>
+          <button id="mobile-menu-btn" type="button" aria-label="منوی موبایل" class="md:hidden inline-flex items-center justify-center w-10 h-10 rounded-full text-light-on-surface hover:bg-light-surface-container">
+            <span class="material-symbols-outlined text-[22px]" aria-hidden="true">menu</span>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Drawer -->
+      <div id="mobile-menu" hidden class="md:hidden border-t border-light-outline-variant/60 bg-light-surface px-6 py-4">
+        <nav class="flex flex-col gap-3">
+          <a href="../home/Home.html" class="font-label text-label-lg text-light-primary py-1">صفحه اصلی</a>
+          <a href="../catalog/Catalog.html" class="font-label text-label-lg text-light-on-surface py-1">محصولات و دسته‌بندی‌ها</a>
+          <a href="../catalog/Catalog.html?cat=skincare" class="font-label text-label-lg text-light-on-surface py-1">مراقبت پوست</a>
+          <a href="../catalog/Catalog.html?cat=snpe" class="font-label text-label-lg text-light-on-surface py-1">تجهیزات SNPE</a>
+          <a href="../account/Account.html" class="font-label text-label-lg text-light-on-surface py-1">حساب کاربری</a>
+          <a href="../auth/Auth.html" class="font-label text-label-lg text-light-on-surface py-1">ورود و ثبت‌نام</a>
+        </nav>
+      </div>
+    </header>
+
+    <main class="flex-1">
+      <!-- 1. Full-bleed Hero Section -->
+      <section class="relative w-full min-h-[620px] lg:min-h-[700px] flex items-center justify-center overflow-hidden bg-light-surface-container">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAG3SSKNRCzXhiHZv73OemrSyQ3z8tWxOd9f7uEKTsPxBw0wB7BBT9MBIG6GWoTT4mSeeYsBLMdxb0aJ42F_n8CBCK47ebrcdUSzrW0wIOg6XdRI3s82VV4MueSW0xUiFTdgdC1qU9iGiy9cLzq0QBoGkft2ZVhMIsiZLLWUykYcipNKreT7d0oa5FxjEBJSYzXn9l5Tj9_Czw6U1S0al3LUruUajc5xsjsWvTrugp-DeDrDV4" alt="مجموعه محصولات مراقبت پوست و زیبایی کره‌ای لونا" class="absolute inset-0 w-full h-full object-cover" data-stitch-original-src="66dbe8879bd0a83f===../../images/hero_kbeauty.jpg">
+        <div class="absolute inset-0 bg-light-scrim/60"></div>
+        <div class="relative z-10 max-w-3xl mx-auto px-6 py-16 text-center flex flex-col items-center gap-6">
+          <span data-design-text-token="label-lg" class="inline-flex items-center rounded-full bg-light-surface-container-lowest/90 text-light-primary px-4 py-1.5 font-label text-label-lg">
+            فروشگاه تخصصی زیبایی و مراقبت شخصی لونا
+          </span>
+          <h1 data-design-text-token="display-lg" class="font-headline text-display-lg-mobile md:text-display-lg text-light-on-primary text-balance">
+            زیبایی در سلامت است.
+          </h1>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-surface-container-lowest max-w-xl text-pretty">
+            با مجموعه‌ای منتخب از محصولات مراقبت پوست و زیبایی کره‌ای، تجربه‌ای متفاوت از مراقبت و رسیدگی به خود را آغاز کنید.
+          </p>
+          <div class="flex flex-wrap items-center justify-center gap-4 pt-2">
+            <!-- COMPONENT: button-primary -->
+            <a href="../catalog/Catalog.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 rounded-full bg-light-primary text-light-on-primary px-7 py-3.5 transition-colors duration-state-change hover:bg-light-primary-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-on-primary">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">مشاهده محصولات</span>
+            </a>
+            <!-- COMPONENT: button-secondary -->
+            <a href="https://t.me/Lunaloop01" target="_blank" rel="noopener" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-2 rounded-full bg-light-surface-container-lowest text-light-primary px-7 py-3.5 transition-colors duration-state-change hover:bg-light-surface-container focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">مشاوره و پشتیبانی</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Brands Bar -->
+      <section aria-label="برندهای شاخص" class="border-b border-light-outline-variant/50 bg-light-surface-container-lowest">
+        <div class="max-w-[1280px] mx-auto px-6 py-8 flex flex-wrap items-center justify-between gap-6">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface-variant">برندهای شاخص و منتخب جهانی:</span>
+          <div class="flex flex-wrap items-center gap-8 md:gap-12 text-light-on-surface">
+            <span data-design-text-token="headline-sm" class="font-headline text-headline-sm">Beauty of Joseon</span>
+            <span data-design-text-token="headline-sm" class="font-headline text-headline-sm">AXIS-Y</span>
+            <span data-design-text-token="headline-sm" class="font-headline text-headline-sm">Dr. Althea</span>
+            <span data-design-text-token="headline-sm" class="font-headline text-headline-sm">BB LAB</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- Categories Overview -->
+      <section class="max-w-[1280px] mx-auto px-6 py-16">
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 items-stretch">
+          <a href="../catalog/Catalog.html?cat=skincare" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full rounded-xl bg-light-surface-container-lowest border border-light-outline-variant/60 p-6 flex flex-col justify-between gap-4 transition-colors duration-state-change hover:border-light-primary">
+            <div class="flex items-center justify-between">
+              <span class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container text-light-primary">
+                <span class="material-symbols-outlined text-[22px]" aria-hidden="true">spa</span>
+              </span>
+              <span class="material-symbols-outlined text-light-on-surface-variant" aria-hidden="true">arrow_back</span>
+            </div>
+            <div>
+              <h2 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface mb-1">محصولات مراقبت پوست</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">سرم‌ها، کرم‌های ترمیم‌کننده و کلاژن کره‌ای</p>
+            </div>
+          </a>
+
+          <a href="../catalog/Catalog.html?cat=haircare" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full rounded-xl bg-light-surface-container-lowest border border-light-outline-variant/60 p-6 flex flex-col justify-between gap-4 transition-colors duration-state-change hover:border-light-primary">
+            <div class="flex items-center justify-between">
+              <span class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container text-light-primary">
+                <span class="material-symbols-outlined text-[22px]" aria-hidden="true">water_drop</span>
+              </span>
+              <span class="material-symbols-outlined text-light-on-surface-variant" aria-hidden="true">arrow_back</span>
+            </div>
+            <div>
+              <h2 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface mb-1">محصولات مراقبت مو</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">تقویت‌کننده، ترمیم و مراقبت تخصصی مو</p>
+            </div>
+          </a>
+
+          <a href="../catalog/Catalog.html?cat=makeup" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full rounded-xl bg-light-surface-container-lowest border border-light-outline-variant/60 p-6 flex flex-col justify-between gap-4 transition-colors duration-state-change hover:border-light-primary">
+            <div class="flex items-center justify-between">
+              <span class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container text-light-primary">
+                <span class="material-symbols-outlined text-[22px]" aria-hidden="true">auto_awesome</span>
+              </span>
+              <span class="material-symbols-outlined text-light-on-surface-variant" aria-hidden="true">arrow_back</span>
+            </div>
+            <div>
+              <h2 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface mb-1">محصولات آرایشی و ابزارهای زیبایی</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">آرایشی منتخب و ابزارهای برقی مراقبتی</p>
+            </div>
+          </a>
+
+          <a href="../catalog/Catalog.html?cat=snpe" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="h-full rounded-xl bg-light-surface-container-lowest border border-light-outline-variant/60 p-6 flex flex-col justify-between gap-4 transition-colors duration-state-change hover:border-light-primary">
+            <div class="flex items-center justify-between">
+              <span class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container text-light-primary">
+                <span class="material-symbols-outlined text-[22px]" aria-hidden="true">self_improvement</span>
+              </span>
+              <span class="material-symbols-outlined text-light-on-surface-variant" aria-hidden="true">arrow_back</span>
+            </div>
+            <div>
+              <h2 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface mb-1">محصولات ورزشی و تجهیزات SNPE</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">ابزارهای تخصصی تمرینات متد SNPE</p>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- Campaign 1 -->
+      <section class="max-w-[1280px] mx-auto px-6 pb-16">
+        <div class="rounded-2xl bg-light-surface-container-low border border-light-outline-variant/50 overflow-hidden grid grid-cols-1 lg:grid-cols-12 items-center">
+          <div class="lg:col-span-6 p-8 md:p-14 flex flex-col items-start gap-5">
+            <span data-design-text-token="label-md" class="inline-flex items-center rounded-full bg-light-secondary-container text-light-on-secondary-container px-3.5 py-1 font-label text-label-md">
+              محصولات مراقبت پوست
+            </span>
+            <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile md:text-display-md text-light-on-surface text-balance">
+              راز پوستی شفاف، از مراقبت درست شروع می‌شود.
+            </h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+              با محصولات منتخب مراقبت پوستی کره‌ای، زیبایی طبیعی پوستت را کشف کن. از سرم‌های مراقبتی و روشن‌کننده تا کرم‌های ترمیم‌کننده، انتخاب‌هایی برای داشتن پوستی شاداب، سالم و درخشان.
+            </p>
+            <a href="../catalog/Catalog.html?cat=skincare" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 rounded-full bg-light-primary text-light-on-primary px-6 py-3 transition-colors duration-state-change hover:bg-light-primary-container">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">مشاهده محصولات مراقبت پوست</span>
+            </a>
+          </div>
+          <div class="lg:col-span-6 h-72 lg:h-[440px]">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrC6XE34k6eQIsF1pGIOaPMjqMSPvCtDxRxnp-Zip4JR98iUXa9TLwUXXODbtVuB5rVrQRbYXKxAxKGW_vmxYz-olyxKeY-hzDoXMkyxP3nTixOaVsHV38nUMN3N4dMcRT_AFuo2BsIsuHSdXddGRvykAuTnRaTfsI3H441JIaoZmNSPp9EVfafdIALr-w4kloiWia6O6O6cueH3h2l2anfMdSDtzmekMOffFPn6qZabhHAwEx3xzjFNdjU" alt="محصولات مراقبت پوست کره‌ای لونا" class="w-full h-full object-cover" data-stitch-original-src="17dcf185717a9ef4===../../images/campaign_skincare.jpg">
+          </div>
+        </div>
+      </section>
+
+      <!-- Featured Products: انتخاب‌های ویژه لونا -->
+      <section class="max-w-[1280px] mx-auto px-6 py-12">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4 mb-10">
+          <div>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface mb-2">انتخاب‌های ویژه لونا</h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant">مجموعه‌ای از محصولات محبوب و منتخب برای مراقبت و زیبایی روزانه.</p>
+          </div>
+          <a href="../catalog/Catalog.html" data-design-text-token="label-lg" class="inline-flex items-center gap-1.5 font-label text-label-lg text-light-primary hover:underline">
+            <span>مشاهده همه محصولات</span>
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">arrow_back</span>
+          </a>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 items-stretch">
+          <!-- Product 1: AXIS-Y -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-xl bg-light-surface-container-lowest border border-light-outline-variant/60 overflow-hidden flex flex-col transition-transform duration-card-hover ease-card-hover hover:-translate-y-1">
+            <a href="../product-details/ProductDetails.html?id=axis-y" class="block aspect-square bg-light-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBywjIl0vIeRKxCUqwZeJLZJ2XUT6BMaP6hnSPXilIHgaH7LlUdt8LMj4ncOjJpaWpAdsmcJyfIGrPU0OiIvp8sGUNO-ATQ3KzYX0uMYueHswYpek74VoWQvhuR1OTLwabzWi-1aUgYb9i170NOug5_l92Z5O4qZo6TzNcrS13nqA86b-9h1P5QJNsyCgS9mWKnWHc7ymXUFiUFlcAvUbFukZ0l1BP6J7W1X4dBtB_0QjEKGEgQGN_R" alt="سرم اکسیس وای (AXIS-Y)" class="w-full h-full object-cover" data-stitch-original-src="f958157fdddc6849===../../images/prod_axisy_serum.jpg">
+            </a>
+            <div class="p-5 flex flex-col gap-3 flex-1 justify-between">
+              <div class="flex flex-col gap-2">
+                <div class="flex items-center justify-between gap-2">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">مراقبت پوست</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-success">موجود · تأیید با فروشگاه</span>
+                </div>
+                <a href="../product-details/ProductDetails.html?id=axis-y" class="hover:text-light-primary transition-colors">
+                  <h3 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">سرم اکسیس وای (AXIS-Y)</h3>
+                </a>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  سرم مراقبتی با تمرکز بر کمک به کاهش جوش، بهبود ظاهر لک‌ها و شفاف‌تر شدن پوست.
+                </p>
+              </div>
+              <div class="flex flex-col gap-3 pt-2">
+                <div class="flex items-center justify-between">
+                  <span data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface tabular-nums">۲,۹۸۰,۰۰۰ تومان</span>
+                </div>
+                <footer class="pt-3 border-t border-light-outline-variant/40 flex items-center gap-2">
+                  <button type="button" onclick="addToCart(&#39;axis-y&#39;)" class="flex-1 inline-flex items-center justify-center gap-1.5 rounded-full bg-light-primary text-light-on-primary px-4 py-2.5 hover:bg-light-primary-container transition-colors duration-state-change">
+                    <span data-design-text-token="label-lg" class="font-label text-label-lg">افزودن به سبد</span>
+                  </button>
+                  <a href="https://t.me/Lunaloop01" target="_blank" rel="noopener" class="inline-flex items-center justify-center rounded-full bg-light-surface-container text-light-primary px-4 py-2.5 hover:bg-light-secondary-container transition-colors duration-state-change">
+                    <span data-design-text-token="label-lg" class="font-label text-label-lg">خرید از تلگرام</span>
+                  </a>
+                </footer>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 2: Dr. Althea 345 -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-xl bg-light-surface-container-lowest border border-light-outline-variant/60 overflow-hidden flex flex-col transition-transform duration-card-hover ease-card-hover hover:-translate-y-1">
+            <a href="../product-details/ProductDetails.html?id=dr-althea" class="block aspect-square bg-light-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDlkvecHxoTmw_Zyf5usaAJQ5fFKN4FcvUbFLhIzffLfyT1g8Wamzyjq-Tci5KInjjYLrXTgRkM2_Gvp4OUEtJqJEHteXUPjeU54E7XkTvuGbcv19klZBR5QYoFfF1u3eAKrs1TpeUKhCymPYT2s-zhZsGacbHf0ZLWEtgt18w_KbMx6LaeMyw2kSARMGC-MOaD3JjTPF6p7PS0lXf1MZi4EFU8Pky4o9dD7c_1Jm-YMnG8EtYTfbtJHxsEzw" alt="کرم ترمیم‌کننده پوست Dr. Althea 345" class="w-full h-full object-cover" data-stitch-original-src="c309816ae0f60a89===../../images/prod_dralthea_cream.jpg">
+            </a>
+            <div class="p-5 flex flex-col gap-3 flex-1 justify-between">
+              <div class="flex flex-col gap-2">
+                <div class="flex items-center justify-between gap-2">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">مراقبت پوست</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-success">موجود · تأیید با فروشگاه</span>
+                </div>
+                <a href="../product-details/ProductDetails.html?id=dr-althea" class="hover:text-light-primary transition-colors">
+                  <h3 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">کرم ترمیم‌کننده پوست Dr. Althea 345</h3>
+                </a>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  کرم مراقبتی برای کمک به ترمیم، تسکین و تقویت سد دفاعی پوست.
+                </p>
+              </div>
+              <div class="flex flex-col gap-3 pt-2">
+                <div class="flex items-center justify-between">
+                  <span data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface tabular-nums">۴,۹۰۰,۰۰۰ تومان</span>
+                </div>
+                <footer class="pt-3 border-t border-light-outline-variant/40 flex items-center gap-2">
+                  <button type="button" onclick="addToCart(&#39;dr-althea&#39;)" class="flex-1 inline-flex items-center justify-center gap-1.5 rounded-full bg-light-primary text-light-on-primary px-4 py-2.5 hover:bg-light-primary-container transition-colors duration-state-change">
+                    <span data-design-text-token="label-lg" class="font-label text-label-lg">افزودن به سبد</span>
+                  </button>
+                  <a href="https://t.me/Lunaloop01" target="_blank" rel="noopener" class="inline-flex items-center justify-center rounded-full bg-light-surface-container text-light-primary px-4 py-2.5 hover:bg-light-secondary-container transition-colors duration-state-change">
+                    <span data-design-text-token="label-lg" class="font-label text-label-lg">خرید از تلگرام</span>
+                  </a>
+                </footer>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 3: BB LAB Collagen -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-xl bg-light-surface-container-lowest border border-light-outline-variant/60 overflow-hidden flex flex-col transition-transform duration-card-hover ease-card-hover hover:-translate-y-1">
+            <a href="../product-details/ProductDetails.html?id=bb-lab" class="block aspect-square bg-light-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBcA2_dGSnb7mhoxLK46mBXd7subQniIiWMXXo1oD7jIgdgczgn3B7vJY37L6Evw3OoGVJuHHoLnCrlllVTPtQDg1vwk94k032cdLu111HpUDrnbSxZpcP4Xs_DoFlpTQbyZlZlITYrzEfRMBb7jzFURA4IsYBI7JRGmXRbSn0e00QGejubS9b2bEkFKujDoc-j9wo4YdgLgF-3BjGnGs1_xaaxT-UB6u6Mrwj4qBYBEA-36RpKdK_nCixjHA" alt="کلاژن خوراکی کره‌ای BB LAB" class="w-full h-full object-cover" data-stitch-original-src="10b49d65e66521fe===../../images/prod_bblab_collagen.jpg">
+            </a>
+            <div class="p-5 flex flex-col gap-3 flex-1 justify-between">
+              <div class="flex flex-col gap-2">
+                <div class="flex items-center justify-between gap-2">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">مراقبت پوست و زیبایی</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-success">موجود · تأیید با فروشگاه</span>
+                </div>
+                <a href="../product-details/ProductDetails.html?id=bb-lab" class="hover:text-light-primary transition-colors">
+                  <h3 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">کلاژن خوراکی کره‌ای BB LAB</h3>
+                </a>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  مکمل کلاژن خوراکی با هدف حمایت از سلامت و شادابی پوست.
+                </p>
+              </div>
+              <div class="flex flex-col gap-3 pt-2">
+                <div class="flex items-center justify-between">
+                  <span data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface tabular-nums">۳,۰۰۰,۰۰۰ تومان</span>
+                </div>
+                <footer class="pt-3 border-t border-light-outline-variant/40 flex items-center gap-2">
+                  <button type="button" onclick="addToCart(&#39;bb-lab&#39;)" class="flex-1 inline-flex items-center justify-center gap-1.5 rounded-full bg-light-primary text-light-on-primary px-4 py-2.5 hover:bg-light-primary-container transition-colors duration-state-change">
+                    <span data-design-text-token="label-lg" class="font-label text-label-lg">افزودن به سبد</span>
+                  </button>
+                  <a href="https://t.me/Lunaloop01" target="_blank" rel="noopener" class="inline-flex items-center justify-center rounded-full bg-light-surface-container text-light-primary px-4 py-2.5 hover:bg-light-secondary-container transition-colors duration-state-change">
+                    <span data-design-text-token="label-lg" class="font-label text-label-lg">خرید از تلگرام</span>
+                  </a>
+                </footer>
+              </div>
+            </div>
+          </article>
+
+          <!-- Product 4: SNPE Pillow -->
+          <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="h-full rounded-xl bg-light-surface-container-lowest border border-light-outline-variant/60 overflow-hidden flex flex-col transition-transform duration-card-hover ease-card-hover hover:-translate-y-1">
+            <a href="../product-details/ProductDetails.html?id=snpe-pillow" class="block aspect-square bg-light-surface-container-low overflow-hidden">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDALkrt6ALIFneBt5WpC146Ihmbd9P6vEV84nIhM1eP9GX4m8MwDrQHLVj5vEVaKS8B2i9A4W5aXTAV5Cx7Tt-5ftQdcbnO_pCuNSv6uZvjI97a1mO-DdvYsdqVSxGtKXma71EutSkax0sK9cLT6AHDQol67YSDpediMbSesKBb0YGEB8JMqWzXyESj1E8qjy0151V4KqEa7M4JX2uB7xFZIeihpFw3k9X5e01jwRRh91IJeFUJLv1Z7w" alt="بالش موج‌دار SNPE" class="w-full h-full object-cover" data-stitch-original-src="ba87fedde56566ad===../../images/prod_snpe_pillow.jpg">
+            </a>
+            <div class="p-5 flex flex-col gap-3 flex-1 justify-between">
+              <div class="flex flex-col gap-2">
+                <div class="flex items-center justify-between gap-2">
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">تجهیزات ورزشی SNPE</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md text-success">موجود · تأیید با فروشگاه</span>
+                </div>
+                <a href="../product-details/ProductDetails.html?id=snpe-pillow" class="hover:text-light-primary transition-colors">
+                  <h3 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">بالش موج‌دار SNPE</h3>
+                </a>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty">
+                  بالش موج‌دار سرامیکی مخصوص تمرینات و حرکات مرتبط با متد SNPE.
+                </p>
+              </div>
+              <div class="flex flex-col gap-3 pt-2">
+                <div class="flex items-center justify-between">
+                  <span data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface tabular-nums">۲,۹۰۰,۰۰۰ تومان</span>
+                </div>
+                <footer class="pt-3 border-t border-light-outline-variant/40 flex items-center gap-2">
+                  <button type="button" onclick="addToCart(&#39;snpe-pillow&#39;)" class="flex-1 inline-flex items-center justify-center gap-1.5 rounded-full bg-light-primary text-light-on-primary px-4 py-2.5 hover:bg-light-primary-container transition-colors duration-state-change">
+                    <span data-design-text-token="label-lg" class="font-label text-label-lg">افزودن به سبد</span>
+                  </button>
+                  <a href="https://t.me/Lunaloop01" target="_blank" rel="noopener" class="inline-flex items-center justify-center rounded-full bg-light-surface-container text-light-primary px-4 py-2.5 hover:bg-light-secondary-container transition-colors duration-state-change">
+                    <span data-design-text-token="label-lg" class="font-label text-label-lg">خرید از تلگرام</span>
+                  </a>
+                </footer>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Campaign 2 -->
+      <section class="max-w-[1280px] mx-auto px-6 py-12">
+        <div class="rounded-2xl bg-light-surface-container-lowest border border-light-outline-variant/60 overflow-hidden grid grid-cols-1 lg:grid-cols-12 items-center">
+          <div class="lg:col-span-6 h-72 lg:h-[420px] order-2 lg:order-1">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDsxETWMWVIiSRVUzXtkuPpu-WX4LIfyzhoR2UmrM1s70i0AjLsH7b4NFGxsoPveDS2rrwz9mutrAyXU9ANPnTdGsZcd0gysz0mMwYKefqxZR9Ttfnz66q1jr8-ZmeqeoRreiY557-hKAXiwSVpWnHBbPYusCtKdhxfzx0--1MmUyXki4zBVabyOOrPb4RzCdQmBXhEVSbIp0o-m39Pc0mfZXvVurdhzNp2Ygf7rOyB2soVbTJF" alt="محصولات آرایشی و ابزارهای برقی زیبایی لونا" class="w-full h-full object-cover" data-stitch-original-src="0bc3f1b077ca207e===../../images/campaign_tools.jpg">
+          </div>
+          <div class="lg:col-span-6 p-8 md:p-14 flex flex-col items-start gap-5 order-1 lg:order-2">
+            <span data-design-text-token="label-md" class="inline-flex items-center rounded-full bg-light-secondary-container text-light-on-secondary-container px-3.5 py-1 font-label text-label-md">
+              محصولات آرایشی و ابزارهای برقی زیبایی
+            </span>
+            <h2 data-design-text-token="display-md" class="font-headline text-display-md-mobile md:text-display-md text-light-on-surface text-balance">
+              زیبایی، فراتر از مراقبت روزانه است.
+            </h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant text-pretty">
+              با مجموعه‌ای از محصولات منتخب زیبایی، ابزارهای برقی مراقبتی و محصولات آرایشی، تجربه‌ای متفاوت از رسیدگی به خودت داشته باش. در لونا، کیفیت و زیبایی در کنار هم قرار می‌گیرند.
+            </p>
+            <a href="../catalog/Catalog.html?cat=makeup" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-2 rounded-full bg-light-primary text-light-on-primary px-6 py-3 transition-colors duration-state-change hover:bg-light-primary-container">
+              <span data-design-text-token="label-lg" class="font-label text-label-lg">کشف محصولات</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Popular & New Section: محبوب‌ترین‌های لونا -->
+      <section class="max-w-[1280px] mx-auto px-6 py-12">
+        <div class="mb-8">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface mb-2">محبوب‌ترین‌های لونا</h2>
+          <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant">محصولات پرطرفدار و تازه‌منتخب برای تجربه یک روتین مراقبتی کامل‌تر.</p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6 items-stretch">
+          <a href="../product-details/ProductDetails.html?id=dr-althea" class="group rounded-xl bg-light-surface-container-lowest border border-light-outline-variant/60 p-6 flex items-center gap-6 transition-colors duration-state-change hover:border-light-primary">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDlkvecHxoTmw_Zyf5usaAJQ5fFKN4FcvUbFLhIzffLfyT1g8Wamzyjq-Tci5KInjjYLrXTgRkM2_Gvp4OUEtJqJEHteXUPjeU54E7XkTvuGbcv19klZBR5QYoFfF1u3eAKrs1TpeUKhCymPYT2s-zhZsGacbHf0ZLWEtgt18w_KbMx6LaeMyw2kSARMGC-MOaD3JjTPF6p7PS0lXf1MZi4EFU8Pky4o9dD7c_1Jm-YMnG8EtYTfbtJHxsEzw" alt="کرم ترمیم‌کننده پوست Dr. Althea 345" class="w-28 h-28 rounded-lg object-cover shrink-0 bg-light-surface-container-low" data-stitch-original-src="c309816ae0f60a89===../../images/prod_dralthea_cream.jpg">
+            <div class="flex flex-col gap-1.5">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">پرفروش‌ترین مراقبت پوست</span>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors">کرم ترمیم‌کننده پوست Dr. Althea 345</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">ترمیم، تسکین و تقویت سد دفاعی پوست</p>
+              <span data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface tabular-nums pt-1">۴,۹۰۰,۰۰۰ تومان</span>
+            </div>
+          </a>
+
+          <a href="../product-details/ProductDetails.html?id=bb-lab" class="group rounded-xl bg-light-surface-container-lowest border border-light-outline-variant/60 p-6 flex items-center gap-6 transition-colors duration-state-change hover:border-light-primary">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBcA2_dGSnb7mhoxLK46mBXd7subQniIiWMXXo1oD7jIgdgczgn3B7vJY37L6Evw3OoGVJuHHoLnCrlllVTPtQDg1vwk94k032cdLu111HpUDrnbSxZpcP4Xs_DoFlpTQbyZlZlITYrzEfRMBb7jzFURA4IsYBI7JRGmXRbSn0e00QGejubS9b2bEkFKujDoc-j9wo4YdgLgF-3BjGnGs1_xaaxT-UB6u6Mrwj4qBYBEA-36RpKdK_nCixjHA" alt="کلاژن خوراکی کره‌ای BB LAB" class="w-28 h-28 rounded-lg object-cover shrink-0 bg-light-surface-container-low" data-stitch-original-src="10b49d65e66521fe===../../images/prod_bblab_collagen.jpg">
+            <div class="flex flex-col gap-1.5">
+              <span data-design-text-token="label-md" class="font-label text-label-md text-light-primary">تازه‌منتخب روتین زیبایی</span>
+              <h3 data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-on-surface group-hover:text-light-primary transition-colors">کلاژن خوراکی کره‌ای BB LAB</h3>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">حمایت از سلامت و شادابی پوست</p>
+              <span data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface tabular-nums pt-1">۳,۰۰۰,۰۰۰ تومان</span>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- Benefits of LUNA -->
+      <section class="bg-light-surface-container-low border-y border-light-outline-variant/50 py-16 mt-6">
+        <div class="max-w-[1280px] mx-auto px-6">
+          <div class="max-w-xl mb-10">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface mb-2">مزایای خرید از لونا</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">تجربه‌ای مطمئن، شفاف و ساده از انتخاب تا تحویل محصولات زیبایی و مراقبت شخصی.</p>
+          </div>
+          <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5">
+            <div class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant/60 p-6 flex items-start gap-4">
+              <span class="material-symbols-outlined text-light-primary text-[24px] shrink-0" aria-hidden="true">verified</span>
+              <div>
+                <h3 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">ارائه محصولات با اصالت تأییدشده</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-1">انتخاب و بررسی دقیق اصالت کالا پیش از عرضه.</p>
+              </div>
+            </div>
+            <div class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant/60 p-6 flex items-start gap-4">
+              <span class="material-symbols-outlined text-light-primary text-[24px] shrink-0" aria-hidden="true">workspace_premium</span>
+              <div>
+                <h3 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">انتخاب محصولات از برندهای معتبر</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-1">گلچینی از برندهای شناخته‌شده کره‌ای و جهانی.</p>
+              </div>
+            </div>
+            <div class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant/60 p-6 flex items-start gap-4">
+              <span class="material-symbols-outlined text-light-primary text-[24px] shrink-0" aria-hidden="true">category</span>
+              <div>
+                <h3 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">تنوع محصولات مراقبت پوست و زیبایی</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-1">از مراقبت پوست و مو تا آرایشی و تجهیزات SNPE.</p>
+              </div>
+            </div>
+            <div class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant/60 p-6 flex items-start gap-4">
+              <span class="material-symbols-outlined text-light-primary text-[24px] shrink-0" aria-hidden="true">send</span>
+              <div>
+                <h3 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">امکان ثبت سفارش از طریق تلگرام</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-1">ارتباط مستقیم و سریع با پشتیبانی @Lunaloop01.</p>
+              </div>
+            </div>
+            <div class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant/60 p-6 flex items-start gap-4">
+              <span class="material-symbols-outlined text-light-primary text-[24px] shrink-0" aria-hidden="true">local_shipping</span>
+              <div>
+                <h3 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">ارسال عادی و ارسال سریع</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-1">انتخاب روش ارسال متناسب با زمان‌بندی شما.</p>
+              </div>
+            </div>
+            <div class="rounded-xl bg-light-surface-container-lowest border border-light-outline-variant/60 p-6 flex items-start gap-4">
+              <span class="material-symbols-outlined text-light-primary text-[24px] shrink-0" aria-hidden="true">support_agent</span>
+              <div>
+                <h3 data-design-text-token="title-md" class="font-headline text-title-md text-light-on-surface">پشتیبانی و پاسخگویی به مشتریان</h3>
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant mt-1">همراهی و راهنمایی پیش و پس از ثبت سفارش.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- About Us & Contact -->
+      <section id="about" class="max-w-[1280px] mx-auto px-6 py-16">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
+          <div class="lg:col-span-7 flex flex-col gap-4">
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface">درباره ما</h2>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+              لونا با هدف ارائه محصولات منتخب زیبایی و مراقبت شخصی فعالیت می‌کند. ما مجموعه‌ای از محصولات مراقبت پوست و مو، محصولات آرایشی، ابزارهای برقی زیبایی و محصولات محبوب کره‌ای را گردآوری کرده‌ایم تا تجربه‌ای مطمئن و لذت‌بخش از خرید آنلاین داشته باشید.
+            </p>
+            <p data-design-text-token="body-lg" class="font-body text-body-lg text-light-on-surface-variant max-w-prose text-pretty">
+              در لونا، اصالت کالا، کیفیت محصولات و رضایت مشتریان از مهم‌ترین اولویت‌های ماست. باور داریم زیبایی از مراقبت درست آغاز می‌شود.
+            </p>
+            <p data-design-text-token="headline-sm" class="font-headline text-headline-sm text-light-primary pt-2">
+              LUNA؛ زیبایی در سلامت است.
+            </p>
+          </div>
+
+          <div class="lg:col-span-5 rounded-2xl bg-light-surface-container-lowest border border-light-outline-variant/60 p-8 flex flex-col gap-5">
+            <h3 data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">تماس با ما</h3>
+            <div class="flex flex-col gap-4">
+              <a href="https://t.me/Lunaloop01" target="_blank" rel="noopener" class="flex items-center justify-between p-4 rounded-xl bg-light-surface-container-low hover:bg-light-secondary-container/50 transition-colors">
+                <div class="flex items-center gap-3">
+                  <span class="material-symbols-outlined text-light-primary" aria-hidden="true">send</span>
+                  <div>
+                    <div data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">تلگرام پشتیبانی و خرید</div>
+                    <div data-design-text-token="body-md" class="font-body text-body-md text-light-primary" dir="ltr">@Lunaloop01</div>
+                  </div>
+                </div>
+                <span class="material-symbols-outlined text-light-on-surface-variant" aria-hidden="true">arrow_back</span>
+              </a>
+              <a href="mailto:Asu961072@gmail.com" class="flex items-center justify-between p-4 rounded-xl bg-light-surface-container-low hover:bg-light-secondary-container/50 transition-colors">
+                <div class="flex items-center gap-3">
+                  <span class="material-symbols-outlined text-light-primary" aria-hidden="true">mail</span>
+                  <div>
+                    <div data-design-text-token="label-lg" class="font-label text-label-lg text-light-on-surface">ایمیل فروشگاه</div>
+                    <div data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant" dir="ltr">Asu961072@gmail.com</div>
+                  </div>
+                </div>
+                <span class="material-symbols-outlined text-light-on-surface-variant" aria-hidden="true">arrow_back</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- FAQ Section -->
+      <section id="faq" class="max-w-[1280px] mx-auto px-6 pb-20">
+        <div class="max-w-3xl">
+          <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-light-on-surface mb-6">پرسش‌های متداول (FAQ)</h2>
+          <div class="flex flex-col gap-3">
+            <details class="group rounded-xl bg-light-surface-container-lowest border border-light-outline-variant/60 p-5" open>
+              <summary class="flex items-center justify-between cursor-pointer list-none font-headline text-title-md text-light-on-surface">
+                <span>۱. آیا محصولات لونا اصل هستند؟</span>
+                <span class="material-symbols-outlined text-light-primary transition-transform group-open:rotate-180" aria-hidden="true">expand_more</span>
+              </summary>
+              <p class="font-body text-body-md text-light-on-surface-variant mt-3 text-pretty">
+                تمام محصولات عرضه‌شده در لونا با هدف ارائه کالای اصیل و معتبر انتخاب می‌شوند.
+              </p>
+            </details>
+
+            <details class="group rounded-xl bg-light-surface-container-lowest border border-light-outline-variant/60 p-5">
+              <summary class="flex items-center justify-between cursor-pointer list-none font-headline text-title-md text-light-on-surface">
+                <span>۲. چگونه سفارش خود را ثبت کنم؟</span>
+                <span class="material-symbols-outlined text-light-primary transition-transform group-open:rotate-180" aria-hidden="true">expand_more</span>
+              </summary>
+              <p class="font-body text-body-md text-light-on-surface-variant mt-3 text-pretty">
+                می‌توانید محصولات را از طریق فروشگاه انتخاب کرده و برای راهنمایی و ثبت سفارش با پشتیبانی تلگرام در ارتباط باشید.
+              </p>
+            </details>
+
+            <details class="group rounded-xl bg-light-surface-container-lowest border border-light-outline-variant/60 p-5">
+              <summary class="flex items-center justify-between cursor-pointer list-none font-headline text-title-md text-light-on-surface">
+                <span>۳. روش‌های ارسال سفارش چیست؟</span>
+                <span class="material-symbols-outlined text-light-primary transition-transform group-open:rotate-180" aria-hidden="true">expand_more</span>
+              </summary>
+              <p class="font-body text-body-md text-light-on-surface-variant mt-3 text-pretty">
+                ارسال سفارش‌ها از طریق روش عادی و سریع انجام می‌شود.
+              </p>
+            </details>
+
+            <details class="group rounded-xl bg-light-surface-container-lowest border border-light-outline-variant/60 p-5">
+              <summary class="flex items-center justify-between cursor-pointer list-none font-headline text-title-md text-light-on-surface">
+                <span>۴. چگونه از موجودی محصولات مطلع شوم؟</span>
+                <span class="material-symbols-outlined text-light-primary transition-transform group-open:rotate-180" aria-hidden="true">expand_more</span>
+              </summary>
+              <p class="font-body text-body-md text-light-on-surface-variant mt-3 text-pretty">
+                وضعیت موجودی در صفحه هر محصول نمایش داده می‌شود. برای اطمینان می‌توانید با پشتیبانی تماس بگیرید.
+              </p>
+            </details>
+
+            <details class="group rounded-xl bg-light-surface-container-lowest border border-light-outline-variant/60 p-5">
+              <summary class="flex items-center justify-between cursor-pointer list-none font-headline text-title-md text-light-on-surface">
+                <span>۵. چگونه با پشتیبانی لونا ارتباط برقرار کنم؟</span>
+                <span class="material-symbols-outlined text-light-primary transition-transform group-open:rotate-180" aria-hidden="true">expand_more</span>
+              </summary>
+              <p class="font-body text-body-md text-light-on-surface-variant mt-3 text-pretty">
+                از طریق تلگرام @Lunaloop01 یا ایمیل فروشگاه (Asu961072@gmail.com) با ما در ارتباط باشید.
+              </p>
+            </details>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <!-- Shared Footer -->
+    <footer class="bg-light-surface-container-low border-t border-light-outline-variant/60">
+      <div class="max-w-[1280px] mx-auto px-6 py-12 grid grid-cols-1 md:grid-cols-4 gap-8">
+        <div class="flex flex-col gap-3">
+          <span class="font-headline text-headline-sm text-light-primary">LUNA — لونا</span>
+          <p class="font-body text-body-md text-light-on-surface-variant">زیبایی در سلامت است. فروشگاه تخصصی محصولات مراقبت پوست، مو، آرایشی و تجهیزات SNPE.</p>
+        </div>
+        <div class="flex flex-col gap-2.5">
+          <span class="font-label text-label-lg text-light-on-surface">دسته‌بندی‌ها</span>
+          <a href="../catalog/Catalog.html?cat=skincare" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary">محصولات مراقبت پوست</a>
+          <a href="../catalog/Catalog.html?cat=haircare" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary">محصولات مراقبت مو</a>
+          <a href="../catalog/Catalog.html?cat=makeup" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary">محصولات آرایشی</a>
+          <a href="../catalog/Catalog.html?cat=snpe" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary">محصولات ورزشی و تجهیزات SNPE</a>
+        </div>
+        <div class="flex flex-col gap-2.5">
+          <span class="font-label text-label-lg text-light-on-surface">دسترسی سریع</span>
+          <a href="../cart/Cart.html" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary">سبد خرید</a>
+          <a href="../account/Account.html" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary">حساب کاربری</a>
+          <a href="../auth/Auth.html" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary">ورود و ثبت‌نام</a>
+          <a href="#faq" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary">پرسش‌های متداول</a>
+        </div>
+        <div class="flex flex-col gap-2.5">
+          <span class="font-label text-label-lg text-light-on-surface">پشتیبانی و ارتباط</span>
+          <a href="https://t.me/Lunaloop01" target="_blank" rel="noopener" class="font-body text-body-md text-light-primary hover:underline">تلگرام: @Lunaloop01</a>
+          <a href="mailto:Asu961072@gmail.com" class="font-body text-body-md text-light-on-surface-variant hover:text-light-primary">ایمیل: Asu961072@gmail.com</a>
+          <span class="font-label text-label-md text-light-on-surface-variant pt-1">ارسال عادی و ارسال سریع</span>
+        </div>
+      </div>
+      <div class="border-t border-light-outline-variant/50 py-5 px-6 text-center">
+        <p class="font-label text-label-md text-light-on-surface-variant">فروشگاه اینترنتی لونا (LUNA) — مشخصات دقیق و موجودی پیش از ثبت نهایی توسط فروشگاه تأیید می‌شود.</p>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Toast feedback -->
+  <div id="luna-toast" hidden role="status" class="fixed bottom-6 left-6 z-50 rounded-full bg-light-inverse-surface text-light-inverse-on-surface px-5 py-3 shadow-lg flex items-center gap-3">
+    <span class="material-symbols-outlined text-[18px] text-light-inverse-primary" aria-hidden="true">check_circle</span>
+    <span id="luna-toast-text" class="font-label text-label-lg">محصول به سبد خرید اضافه شد</span>
+  </div>
+
+  <script>
+    const mobileBtn = document.getElementById('mobile-menu-btn');
+    const mobileMenu = document.getElementById('mobile-menu');
+    if (mobileBtn && mobileMenu) {
+      mobileBtn.addEventListener('click', () => {
+        mobileMenu.hidden = !mobileMenu.hidden;
+      });
+    }
+
+    function getCart() {
+      try {
+        const raw = localStorage.getItem('luna_cart');
+        return raw ? JSON.parse(raw) : { 'axis-y': 1, 'dr-althea': 1 };
+      } catch (e) {
+        return { 'axis-y': 1, 'dr-althea': 1 };
+      }
+    }
+
+    function updateCartBadge() {
+      const cart = getCart();
+      const total = Object.values(cart).reduce((a, b) => a + b, 0);
+      const badge = document.querySelector('#header-cart-badge span');
+      if (badge) {
+        badge.textContent = total.toLocaleString('fa-IR');
+      }
+    }
+
+    function addToCart(id) {
+      const cart = getCart();
+      cart[id] = (cart[id] || 0) + 1;
+      try { localStorage.setItem('luna_cart', JSON.stringify(cart)); } catch (e) {}
+      updateCartBadge();
+      const toast = document.getElementById('luna-toast');
+      if (toast) {
+        toast.hidden = false;
+        setTimeout(() => { toast.hidden = true; }, 2600);
+      }
+    }
+
+    updateCartBadge();
+  </script>
+
+
+</body></html>
